@@ -1,0 +1,692 @@
+fileFormatVersion: 2
+guid: 45ab201047a3d91429805c8a3c1f0798
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1540229523866552368
+    second: PlayerPlane_0
+  - first:
+      213: -2656457152329707963
+    second: PlayerPlane_1
+  - first:
+      213: -5922963890777298535
+    second: PlayerPlane_2
+  - first:
+      213: 4047961302940685361
+    second: PlayerPlane_3
+  - first:
+      213: -5785331319222778839
+    second: PlayerPlane_4
+  - first:
+      213: 1566907961211812503
+    second: PlayerPlane_5
+  - first:
+      213: 8420362614584978320
+    second: PlayerPlane_6
+  - first:
+      213: -904806020260690802
+    second: PlayerPlane_7
+  - first:
+      213: -7662300759793381734
+    second: PlayerPlane_8
+  - first:
+      213: 1387932366957270564
+    second: PlayerPlane_9
+  - first:
+      213: -150398877623649548
+    second: PlayerPlane_10
+  - first:
+      213: 1404573497574517335
+    second: PlayerPlane_11
+  - first:
+      213: 5283277881395099
+    second: PlayerPlane_12
+  - first:
+      213: -1376008879946845048
+    second: PlayerPlane_13
+  - first:
+      213: -33632977587032383
+    second: PlayerPlane_14
+  - first:
+      213: 248041294716514576
+    second: PlayerPlane_15
+  - first:
+      213: -1377149139946878010
+    second: PlayerPlane_16
+  - first:
+      213: 3899381541154045443
+    second: PlayerPlane_17
+  - first:
+      213: 5081933252485067247
+    second: PlayerPlane_18
+  - first:
+      213: -3945642279826329450
+    second: PlayerPlane_19
+  - first:
+      213: -113724834803067048
+    second: PlayerPlane_20
+  - first:
+      213: -3965979755364263752
+    second: PlayerPlane_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PlayerPlane_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 2044
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03882aa679eff5510800000000000000
+      internalID: 1540229523866552368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerPlane_1
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 2032
+        width: 465
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54e87526b4e522bd0800000000000000
+      internalID: -2656457152329707963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerPlane_2
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 2025
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 999e0c8f8b76dcda0800000000000000
+      internalID: -5922963890777298535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerPlane_3
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 2040
+        width: 34
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1349e46ab5f3d2830800000000000000
+      internalID: 4047961302940685361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerPlane_4
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 2015
+        width: 374
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 924c8c131df56bfa0800000000000000
+      internalID: -5785331319222778839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerPlane_5
+      rect:
+        serializedVersion: 2
+        x: 1790
+        y: 2015
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79af2c72d76ceb510800000000000000
+      internalID: 1566907961211812503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerPlane_6
+      rect:
+        serializedVersion: 2
+        x: 1929
+        y: 1994
+        width: 61
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b215a5f232bd470800000000000000
+      internalID: 8420362614584978320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerPlane_7
+      rect:
+        serializedVersion: 2
+        x: 1947
+        y: 2010
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e840abbe7bb7173f0800000000000000
+      internalID: -904806020260690802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerPlane_8
+      rect:
+        serializedVersion: 2
+        x: 1973
+        y: 1897
+        width: 55
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e4f4a3e0a0aa590800000000000000
+      internalID: -7662300759793381734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerPlane_9
+      rect:
+        serializedVersion: 2
+        x: 1974
+        y: 2035
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42651c8522de24310800000000000000
+      internalID: 1387932366957270564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerPlane_10
+      rect:
+        serializedVersion: 2
+        x: 1999
+        y: 1991
+        width: 35
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4faff94840da9edf0800000000000000
+      internalID: -150398877623649548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerPlane_11
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 1984
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a6bdf772c0e7310800000000000000
+      internalID: 1404573497574517335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerPlane_12
+      rect:
+        serializedVersion: 2
+        x: 1931
+        y: 1977
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97ce5dfc15c21000800000000000000
+      internalID: 5283277881395099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerPlane_13
+      rect:
+        serializedVersion: 2
+        x: 1834
+        y: 1887
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8843cfec63f67ece0800000000000000
+      internalID: -1376008879946845048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerPlane_14
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 392
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ceaf2e2cf2888ff0800000000000000
+      internalID: -33632977587032383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerPlane_15
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 325
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011b43d4e38317300800000000000000
+      internalID: 248041294716514576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerPlane_16
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 297
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cb4bb6572263ece0800000000000000
+      internalID: -1377149139946878010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerPlane_17
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 272
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30eb3341ad26d1630800000000000000
+      internalID: 3899381541154045443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerPlane_18
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 112
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe13e9e2e57a68640800000000000000
+      internalID: 5081933252485067247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerPlane_19
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 67
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 690703c50434e39c0800000000000000
+      internalID: -3945642279826329450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerPlane_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 47
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8575c638dd7fb6ef0800000000000000
+      internalID: -113724834803067048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerPlane_21
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 30
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b85f17dc6206f8c0800000000000000
+      internalID: -3965979755364263752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PlayerPlane_0: 1540229523866552368
+      PlayerPlane_1: -2656457152329707963
+      PlayerPlane_10: -150398877623649548
+      PlayerPlane_11: 1404573497574517335
+      PlayerPlane_12: 5283277881395099
+      PlayerPlane_13: -1376008879946845048
+      PlayerPlane_14: -33632977587032383
+      PlayerPlane_15: 248041294716514576
+      PlayerPlane_16: -1377149139946878010
+      PlayerPlane_17: 3899381541154045443
+      PlayerPlane_18: 5081933252485067247
+      PlayerPlane_19: -3945642279826329450
+      PlayerPlane_2: -5922963890777298535
+      PlayerPlane_20: -113724834803067048
+      PlayerPlane_21: -3965979755364263752
+      PlayerPlane_3: 4047961302940685361
+      PlayerPlane_4: -5785331319222778839
+      PlayerPlane_5: 1566907961211812503
+      PlayerPlane_6: 8420362614584978320
+      PlayerPlane_7: -904806020260690802
+      PlayerPlane_8: -7662300759793381734
+      PlayerPlane_9: 1387932366957270564
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

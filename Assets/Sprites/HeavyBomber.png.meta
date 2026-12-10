@@ -1,0 +1,4176 @@
+fileFormatVersion: 2
+guid: 9458926038ec6f740b1b4c3b886797e2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2355100446163411404
+    second: HeavyBomber_0
+  - first:
+      213: -1556542454437325311
+    second: HeavyBomber_1
+  - first:
+      213: -2136798733423993759
+    second: HeavyBomber_2
+  - first:
+      213: -8151532584946351657
+    second: HeavyBomber_3
+  - first:
+      213: 8508045260531909923
+    second: HeavyBomber_4
+  - first:
+      213: 122881662636015897
+    second: HeavyBomber_5
+  - first:
+      213: -5282819906590576695
+    second: HeavyBomber_6
+  - first:
+      213: 4195178293886686231
+    second: HeavyBomber_7
+  - first:
+      213: -5979772199580935801
+    second: HeavyBomber_8
+  - first:
+      213: 320152111235597145
+    second: HeavyBomber_9
+  - first:
+      213: -6623633426585927248
+    second: HeavyBomber_10
+  - first:
+      213: -3335023354285600337
+    second: HeavyBomber_11
+  - first:
+      213: -5552941066432009657
+    second: HeavyBomber_12
+  - first:
+      213: -1450348946877842186
+    second: HeavyBomber_13
+  - first:
+      213: -8429180523399745289
+    second: HeavyBomber_14
+  - first:
+      213: -2803930603082252293
+    second: HeavyBomber_15
+  - first:
+      213: -6775005530508080577
+    second: HeavyBomber_16
+  - first:
+      213: 4384252165309884701
+    second: HeavyBomber_17
+  - first:
+      213: 3714905297747909926
+    second: HeavyBomber_18
+  - first:
+      213: 3265639337027630110
+    second: HeavyBomber_19
+  - first:
+      213: 8776719341061135406
+    second: HeavyBomber_20
+  - first:
+      213: 2864514867142877454
+    second: HeavyBomber_21
+  - first:
+      213: 1120003618681562927
+    second: HeavyBomber_22
+  - first:
+      213: -242864304960438099
+    second: HeavyBomber_23
+  - first:
+      213: -1461776541493935868
+    second: HeavyBomber_24
+  - first:
+      213: 9039342780540881312
+    second: HeavyBomber_25
+  - first:
+      213: -5972405927324376612
+    second: HeavyBomber_26
+  - first:
+      213: -801602573868838464
+    second: HeavyBomber_27
+  - first:
+      213: 5550624399789365180
+    second: HeavyBomber_28
+  - first:
+      213: -6647280400953201011
+    second: HeavyBomber_29
+  - first:
+      213: 2453588951087361218
+    second: HeavyBomber_30
+  - first:
+      213: -5701900974650356848
+    second: HeavyBomber_31
+  - first:
+      213: 3883215513935321568
+    second: HeavyBomber_32
+  - first:
+      213: 1152414474030117692
+    second: HeavyBomber_33
+  - first:
+      213: 4641978779978565439
+    second: HeavyBomber_34
+  - first:
+      213: -7808814180444247597
+    second: HeavyBomber_35
+  - first:
+      213: 595553126741811825
+    second: HeavyBomber_36
+  - first:
+      213: 214259890841891894
+    second: HeavyBomber_37
+  - first:
+      213: 355996720577381461
+    second: HeavyBomber_38
+  - first:
+      213: -4578895867769298737
+    second: HeavyBomber_39
+  - first:
+      213: 1976565671597795628
+    second: HeavyBomber_40
+  - first:
+      213: 1015711031120642601
+    second: HeavyBomber_41
+  - first:
+      213: -211634381758221040
+    second: HeavyBomber_42
+  - first:
+      213: -1181913032142424114
+    second: HeavyBomber_43
+  - first:
+      213: -1942759889355466270
+    second: HeavyBomber_44
+  - first:
+      213: -1998935397672096543
+    second: HeavyBomber_45
+  - first:
+      213: 3526856472408641065
+    second: HeavyBomber_46
+  - first:
+      213: -8246747193886329456
+    second: HeavyBomber_47
+  - first:
+      213: 7444592539447889579
+    second: HeavyBomber_48
+  - first:
+      213: -6905165797117830871
+    second: HeavyBomber_49
+  - first:
+      213: 7852192471463564787
+    second: HeavyBomber_50
+  - first:
+      213: 8246206126119070339
+    second: HeavyBomber_51
+  - first:
+      213: -4988611730025773258
+    second: HeavyBomber_52
+  - first:
+      213: -5518944564203338511
+    second: HeavyBomber_53
+  - first:
+      213: 1585980662861802145
+    second: HeavyBomber_54
+  - first:
+      213: -2288477664026698511
+    second: HeavyBomber_55
+  - first:
+      213: -2441647271550233669
+    second: HeavyBomber_56
+  - first:
+      213: 9203168724030534767
+    second: HeavyBomber_57
+  - first:
+      213: 6181704752405010360
+    second: HeavyBomber_58
+  - first:
+      213: 3946745980941290961
+    second: HeavyBomber_59
+  - first:
+      213: 3851128566809256568
+    second: HeavyBomber_60
+  - first:
+      213: -8585873724964559779
+    second: HeavyBomber_61
+  - first:
+      213: -2939695441552885910
+    second: HeavyBomber_62
+  - first:
+      213: 8216437818183783996
+    second: HeavyBomber_63
+  - first:
+      213: 5304673248165331570
+    second: HeavyBomber_64
+  - first:
+      213: -5368091819207795858
+    second: HeavyBomber_65
+  - first:
+      213: 5008515545945942037
+    second: HeavyBomber_66
+  - first:
+      213: 2755161954327268830
+    second: HeavyBomber_67
+  - first:
+      213: 1317840231874417038
+    second: HeavyBomber_68
+  - first:
+      213: 5811870162448138177
+    second: HeavyBomber_69
+  - first:
+      213: 1695489506332568854
+    second: HeavyBomber_70
+  - first:
+      213: 2590301907470529877
+    second: HeavyBomber_71
+  - first:
+      213: 6409664843761092177
+    second: HeavyBomber_72
+  - first:
+      213: -8377116216771307945
+    second: HeavyBomber_73
+  - first:
+      213: 3325955574536748995
+    second: HeavyBomber_74
+  - first:
+      213: 5345358905119653073
+    second: HeavyBomber_75
+  - first:
+      213: -2823198540499773316
+    second: HeavyBomber_76
+  - first:
+      213: 7271695408896405353
+    second: HeavyBomber_77
+  - first:
+      213: -2178353595181600817
+    second: HeavyBomber_78
+  - first:
+      213: -2347298691938926261
+    second: HeavyBomber_79
+  - first:
+      213: 3387955194157859296
+    second: HeavyBomber_80
+  - first:
+      213: 4804364772526651644
+    second: HeavyBomber_81
+  - first:
+      213: 842088737269197719
+    second: HeavyBomber_82
+  - first:
+      213: -8142180758929826223
+    second: HeavyBomber_83
+  - first:
+      213: -2135610510970985825
+    second: HeavyBomber_84
+  - first:
+      213: -5663290514175333015
+    second: HeavyBomber_85
+  - first:
+      213: 7958138700205251343
+    second: HeavyBomber_86
+  - first:
+      213: -5662792881503858555
+    second: HeavyBomber_87
+  - first:
+      213: -4479315579287981143
+    second: HeavyBomber_88
+  - first:
+      213: -8471278077288740051
+    second: HeavyBomber_89
+  - first:
+      213: -2336206415421743675
+    second: HeavyBomber_90
+  - first:
+      213: 6782664046949425094
+    second: HeavyBomber_91
+  - first:
+      213: -5846190411660246129
+    second: HeavyBomber_92
+  - first:
+      213: -6409370643392999990
+    second: HeavyBomber_93
+  - first:
+      213: 3101486867698723077
+    second: HeavyBomber_94
+  - first:
+      213: 3268617187219103096
+    second: HeavyBomber_95
+  - first:
+      213: -9123462589582558240
+    second: HeavyBomber_96
+  - first:
+      213: -7097424803753155345
+    second: HeavyBomber_97
+  - first:
+      213: -3880136965256327255
+    second: HeavyBomber_98
+  - first:
+      213: -3278779350847104383
+    second: HeavyBomber_99
+  - first:
+      213: 3191924984024306269
+    second: HeavyBomber_100
+  - first:
+      213: -4429345885970350661
+    second: HeavyBomber_101
+  - first:
+      213: 3500582147017618079
+    second: HeavyBomber_102
+  - first:
+      213: 3526216866352677832
+    second: HeavyBomber_103
+  - first:
+      213: 4689646029146492901
+    second: HeavyBomber_104
+  - first:
+      213: 6064550957752133613
+    second: HeavyBomber_105
+  - first:
+      213: 3919541274777008236
+    second: HeavyBomber_106
+  - first:
+      213: 2608639215331016814
+    second: HeavyBomber_107
+  - first:
+      213: 353066503942687171
+    second: HeavyBomber_108
+  - first:
+      213: 2798966229274513136
+    second: HeavyBomber_109
+  - first:
+      213: -5849902929595416583
+    second: HeavyBomber_110
+  - first:
+      213: 2503258090721507989
+    second: HeavyBomber_111
+  - first:
+      213: -4741074282070218176
+    second: HeavyBomber_112
+  - first:
+      213: -5939343029462996551
+    second: HeavyBomber_113
+  - first:
+      213: -2193275141612422476
+    second: HeavyBomber_114
+  - first:
+      213: 3358517399685341454
+    second: HeavyBomber_115
+  - first:
+      213: -4949162606211991659
+    second: HeavyBomber_116
+  - first:
+      213: -8732407506892504294
+    second: HeavyBomber_117
+  - first:
+      213: -4642001560632653818
+    second: HeavyBomber_118
+  - first:
+      213: 3023009356882473402
+    second: HeavyBomber_119
+  - first:
+      213: 6357168002444794973
+    second: HeavyBomber_120
+  - first:
+      213: 2502751026493045394
+    second: HeavyBomber_121
+  - first:
+      213: -1551179276321502936
+    second: HeavyBomber_122
+  - first:
+      213: 7856510854046492481
+    second: HeavyBomber_123
+  - first:
+      213: 7329003944262509289
+    second: HeavyBomber_124
+  - first:
+      213: -8436187476868522815
+    second: HeavyBomber_125
+  - first:
+      213: 2482459965057390369
+    second: HeavyBomber_126
+  - first:
+      213: -6842875907780880155
+    second: HeavyBomber_127
+  - first:
+      213: 1137140296877469526
+    second: HeavyBomber_128
+  - first:
+      213: 545638240292124678
+    second: HeavyBomber_129
+  - first:
+      213: 1609860714407659986
+    second: HeavyBomber_130
+  - first:
+      213: -3013168298168512936
+    second: HeavyBomber_131
+  - first:
+      213: -8567162992980701047
+    second: HeavyBomber_132
+  - first:
+      213: 39883252439326620
+    second: HeavyBomber_133
+  - first:
+      213: 3015293117509060111
+    second: HeavyBomber_134
+  - first:
+      213: 3898872575806191158
+    second: HeavyBomber_135
+  - first:
+      213: 3539710721024636441
+    second: HeavyBomber_136
+  - first:
+      213: 7396744241247055420
+    second: HeavyBomber_137
+  - first:
+      213: 7027974008778600900
+    second: HeavyBomber_138
+  - first:
+      213: 8636461670999563709
+    second: HeavyBomber_139
+  - first:
+      213: 6944865754538467205
+    second: HeavyBomber_140
+  - first:
+      213: 2531236452903098096
+    second: HeavyBomber_141
+  - first:
+      213: -5665938107784296419
+    second: HeavyBomber_142
+  - first:
+      213: 693441237851420522
+    second: HeavyBomber_143
+  - first:
+      213: 1622909848309295877
+    second: HeavyBomber_144
+  - first:
+      213: -1714859131307280541
+    second: HeavyBomber_145
+  - first:
+      213: -2128740084474954144
+    second: HeavyBomber_146
+  - first:
+      213: -154507006370551567
+    second: HeavyBomber_147
+  - first:
+      213: 6506996491827549572
+    second: HeavyBomber_148
+  - first:
+      213: 4283325692176701294
+    second: HeavyBomber_149
+  - first:
+      213: 8272700431615203042
+    second: HeavyBomber_150
+  - first:
+      213: 9013184803675574268
+    second: HeavyBomber_151
+  - first:
+      213: 4034919224942844231
+    second: HeavyBomber_152
+  - first:
+      213: -8220496131817730343
+    second: HeavyBomber_153
+  - first:
+      213: 3775012905670016612
+    second: HeavyBomber_154
+  - first:
+      213: 4414221822099154961
+    second: HeavyBomber_155
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HeavyBomber_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ed0104f90015fd0800000000000000
+      internalID: -2355100446163411404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_1
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 2032
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 106d27572ec066ae0800000000000000
+      internalID: -1556542454437325311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_2
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 2030
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c12c98fd09852e0800000000000000
+      internalID: -2136798733423993759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_3
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 2026
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d1404b7d40ffde80800000000000000
+      internalID: -8151532584946351657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_4
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 2018
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32543fe3616a21670800000000000000
+      internalID: 8508045260531909923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_5
+      rect:
+        serializedVersion: 2
+        x: 1405
+        y: 171
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91144da983094b100800000000000000
+      internalID: 122881662636015897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_6
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 176
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cf6e47d847afa6b0800000000000000
+      internalID: -5282819906590576695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_7
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 160
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7149b886e64483a30800000000000000
+      internalID: 4195178293886686231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_8
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 120
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 789d83eddd4930da0800000000000000
+      internalID: -5979772199580935801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_9
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 111
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9530a4026a8617400800000000000000
+      internalID: 320152111235597145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_10
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 115
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b141f5fd702414a0800000000000000
+      internalID: -6623633426585927248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_11
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 106
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa1dc22dded97b1d0800000000000000
+      internalID: -3335023354285600337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_12
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 112
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a24a4558dffe2b0800000000000000
+      internalID: -5552941066432009657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_13
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 108
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fcfbfc21535fdbe0800000000000000
+      internalID: -1450348946877842186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_14
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 102
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f0fd1349f8850b80800000000000000
+      internalID: -8429180523399745289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_15
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 112
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff7f6ce8ff6619d0800000000000000
+      internalID: -2803930603082252293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_16
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 109
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3a42c29d585af1a0800000000000000
+      internalID: -6775005530508080577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_17
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 105
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1968079d1ef7dc30800000000000000
+      internalID: 4384252165309884701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_18
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 102
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d1b769faefd8330800000000000000
+      internalID: 3714905297747909926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_19
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 100
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e14f218cca1e15d20800000000000000
+      internalID: 3265639337027630110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_20
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 94
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2cdf395dbb2dc970800000000000000
+      internalID: 8776719341061135406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_21
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 95
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0160e5481dc0c720800000000000000
+      internalID: 2864514867142877454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_22
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 93
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f27aaae6b5d0b8f00800000000000000
+      internalID: 1120003618681562927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_23
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 96
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da0063e833c21acf0800000000000000
+      internalID: -242864304960438099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_24
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 99
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4014147faf9b6bbe0800000000000000
+      internalID: -1461776541493935868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_25
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 84
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a9812dcd52327d70800000000000000
+      internalID: 9039342780540881312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_26
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 96
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd1a467c370cd1da0800000000000000
+      internalID: -5972405927324376612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_27
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 102
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c15285c4b220e4f0800000000000000
+      internalID: -801602573868838464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_28
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 101
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb79f0fab77c70d40800000000000000
+      internalID: 5550624399789365180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_29
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 86
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ea4c2b1bd10c3a0800000000000000
+      internalID: -6647280400953201011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_30
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 86
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cca26eb626ec0220800000000000000
+      internalID: 2453588951087361218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_31
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 75
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b03850647ced0b0800000000000000
+      internalID: -5701900974650356848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_32
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 90
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e9966e8fe3f3e530800000000000000
+      internalID: 3883215513935321568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_33
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 85
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c33759ebbd23eff00800000000000000
+      internalID: 1152414474030117692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_34
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 50
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f37068b2b1f9b6040800000000000000
+      internalID: 4641978779978565439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_35
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 76
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d9669130e481a390800000000000000
+      internalID: -7808814180444247597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_36
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 72
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172a154d964d34800800000000000000
+      internalID: 595553126741811825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_37
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 82
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 634be3b4c3439f200800000000000000
+      internalID: 214259890841891894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_38
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 78
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55408379121c0f400800000000000000
+      internalID: 355996720577381461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_39
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 73
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc06b12e77e7470c0800000000000000
+      internalID: -4578895867769298737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_40
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 62
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2961da810c2e6b10800000000000000
+      internalID: 1976565671597795628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_41
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 69
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92244642dc7881e00800000000000000
+      internalID: 1015711031120642601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_42
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 69
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 015ba0da6af101df0800000000000000
+      internalID: -211634381758221040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_43
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 62
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7febbfb50099fe0800000000000000
+      internalID: -1181913032142424114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_44
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 69
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9171f7c2ee905e0800000000000000
+      internalID: -1942759889355466270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_45
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 68
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ececccb8da5244e0800000000000000
+      internalID: -1998935397672096543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_46
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 74
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e44bb8649e1f030800000000000000
+      internalID: 3526856472408641065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_47
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 67
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095b4fbce1bad8d80800000000000000
+      internalID: -8246747193886329456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_48
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 67
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae8053b871805760800000000000000
+      internalID: 7444592539447889579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_49
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 62
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9295d9bea4ceb20a0800000000000000
+      internalID: -6905165797117830871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_50
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 69
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f51599337798fc60800000000000000
+      internalID: 7852192471463564787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_51
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 51
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a2afb08c8607270800000000000000
+      internalID: 8246206126119070339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_52
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 69
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6378775ff04e4cab0800000000000000
+      internalID: -4988611730025773258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_53
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 66
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f44693d825c863b0800000000000000
+      internalID: -5518944564203338511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_54
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 63
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aa248e8209820610800000000000000
+      internalID: 1585980662861802145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_55
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 60
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fcd54f70b1bd30e0800000000000000
+      internalID: -2288477664026698511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_56
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 65
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb352703eb68d1ed0800000000000000
+      internalID: -2441647271550233669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_57
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 63
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6433dba13938bf70800000000000000
+      internalID: 9203168724030534767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_58
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 62
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b7d17168b3d9c550800000000000000
+      internalID: 6181704752405010360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_59
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 56
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ddc4b41f88a5c630800000000000000
+      internalID: 3946745980941290961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_60
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 57
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87266010705f17530800000000000000
+      internalID: 3851128566809256568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_61
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 44
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d54a0294659d8d880800000000000000
+      internalID: -8585873724964559779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_62
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 56
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a67b762329a1437d0800000000000000
+      internalID: -2939695441552885910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_63
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 62
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c361eefb9a6a60270800000000000000
+      internalID: 8216437818183783996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_64
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 62
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272896eb63cfd9940800000000000000
+      internalID: 5304673248165331570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_65
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 60
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b507a8ee4b085b0800000000000000
+      internalID: -5368091819207795858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_66
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 56
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51821205a52d18540800000000000000
+      internalID: 5008515545945942037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_67
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 50
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd0952333d4c3620800000000000000
+      internalID: 2755161954327268830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_68
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 51
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e81d79b65b8e94210800000000000000
+      internalID: 1317840231874417038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_69
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 44
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cfb961ce19e7a050800000000000000
+      internalID: 5811870162448138177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_70
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 46
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61dea5119b6978710800000000000000
+      internalID: 1695489506332568854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_71
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 57
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5553ccf5cd992f320800000000000000
+      internalID: 2590301907470529877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_72
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 50
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15680bd2734b3f850800000000000000
+      internalID: 6409664843761092177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_73
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 48
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7569e294f218ebb80800000000000000
+      internalID: -8377116216771307945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_74
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 46
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf3efe29fa282e20800000000000000
+      internalID: 3325955574536748995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_75
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 38
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dcb0a07a978e2a40800000000000000
+      internalID: 5345358905119653073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_76
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 45
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c781c17a2ebf1d8d0800000000000000
+      internalID: -2823198540499773316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_77
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 36
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96feb1282704ae460800000000000000
+      internalID: 7271695408896405353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_78
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 30
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf610452fee4c1e0800000000000000
+      internalID: -2178353595181600817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_79
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 30
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b41cd35b648bc6fd0800000000000000
+      internalID: -2347298691938926261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_80
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 31
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e108b68c4f640f20800000000000000
+      internalID: 3387955194157859296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_81
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 34
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf8f9d55e488ca240800000000000000
+      internalID: 4804364772526651644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_82
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 32
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79ba946be33bfab00800000000000000
+      internalID: 842088737269197719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_83
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 29
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15e97f62db9210f80800000000000000
+      internalID: -8142180758929826223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_84
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 33
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f92ebf22e89cc52e0800000000000000
+      internalID: -2135610510970985825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_85
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 31
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d6db26843f761b0800000000000000
+      internalID: -5663290514175333015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_86
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 32
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0bd50bdbfcf07e60800000000000000
+      internalID: 7958138700205251343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_87
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 32
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5801a5580e7b961b0800000000000000
+      internalID: -5662792881503858555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_88
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 30
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3baab863646d1c0800000000000000
+      internalID: -4479315579287981143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_89
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 22
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2b86a1b879ff6a80800000000000000
+      internalID: -8471278077288740051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_90
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 38
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd5cc694a0249fd0800000000000000
+      internalID: -2336206415421743675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_91
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 32
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cfdb3db30dd02e50800000000000000
+      internalID: 6782664046949425094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_92
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 30
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8342b78bc82edea0800000000000000
+      internalID: -5846190411660246129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_93
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 30
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acd4ebeab575d07a0800000000000000
+      internalID: -6409370643392999990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_94
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 39
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 509a8b0bfd1ba0b20800000000000000
+      internalID: 3101486867698723077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_95
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 31
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d5eee83067c5d20800000000000000
+      internalID: 3268617187219103096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_96
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 30
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ebbd5aec13f26180800000000000000
+      internalID: -9123462589582558240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_97
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 27
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe42f38aeb1e08d90800000000000000
+      internalID: -7097424803753155345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_98
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 37
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9afc80aecfbf62ac0800000000000000
+      internalID: -3880136965256327255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_99
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 32
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a5fd75d8f6f72d0800000000000000
+      internalID: -3278779350847104383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_100
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 30
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5296768cdefb4c20800000000000000
+      internalID: 3191924984024306269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_101
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 27
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbd3667626dc782c0800000000000000
+      internalID: -4429345885970350661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_102
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 31
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f923f047ae0949030800000000000000
+      internalID: 3500582147017618079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_103
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 11
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c341f7ae83afe030800000000000000
+      internalID: 3526216866352677832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_104
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 23
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ef09997738f41140800000000000000
+      internalID: 4689646029146492901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_105
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 17
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de72217f6fc992450800000000000000
+      internalID: 6064550957752133613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_106
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 9
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c68b095d502056630800000000000000
+      internalID: 3919541274777008236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_107
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 18
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6085f09b8fb33420800000000000000
+      internalID: 2608639215331016814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_108
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 24
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9c79d5d1856e400800000000000000
+      internalID: 353066503942687171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_109
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 21
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fec83ab4fce7d620800000000000000
+      internalID: 2798966229274513136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_110
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 24
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ffb2f69748f0dea0800000000000000
+      internalID: -5849902929595416583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_111
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 22
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59af39e78fb5db220800000000000000
+      internalID: 2503258090721507989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_112
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 20
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ae67b4f02543eb0800000000000000
+      internalID: -4741074282070218176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_113
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 26
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b96aa19bf6339da0800000000000000
+      internalID: -5939343029462996551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_114
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 22
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba3f7111ebef81e0800000000000000
+      internalID: -2193275141612422476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_115
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 16
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e01a634e7c9db9e20800000000000000
+      internalID: 3358517399685341454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_116
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 10
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5977619d4da015bb0800000000000000
+      internalID: -4949162606211991659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_117
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 22
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13c7b583a140d680800000000000000
+      internalID: -8732407506892504294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_118
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 22
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6088eabcc2c449fb0800000000000000
+      internalID: -4642001560632653818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_119
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 17
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab179a55ef2e3f920800000000000000
+      internalID: 3023009356882473402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_120
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 18
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5c9333dd92393850800000000000000
+      internalID: 6357168002444794973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_121
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 18
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29abc576cce8bb220800000000000000
+      internalID: 2502751026493045394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_122
+      rect:
+        serializedVersion: 2
+        x: 1614
+        y: 25
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 829c8ebaaaa197ae0800000000000000
+      internalID: -1551179276321502936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_123
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14721750ffee70d60800000000000000
+      internalID: 7856510854046492481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_124
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 9
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e2243fa14ad5b560800000000000000
+      internalID: 7329003944262509289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_125
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 11
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc17a6cf24acea80800000000000000
+      internalID: -8436187476868522815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_126
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 8
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 127df528f28737220800000000000000
+      internalID: 2482459965057390369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_127
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 15
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e854a2fd983901a0800000000000000
+      internalID: -6842875907780880155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_128
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 10
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65fe92f331fe7cf00800000000000000
+      internalID: 1137140296877469526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_129
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 10
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6083b70b61f729700800000000000000
+      internalID: 545638240292124678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_130
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 16
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d900245acf575610800000000000000
+      internalID: 1609860714407659986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_131
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 13
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e8233b5631f26d0800000000000000
+      internalID: -3013168298168512936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_132
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 8
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 980538e06a25b1980800000000000000
+      internalID: -8567162992980701047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_133
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 9
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9f12265b91bd8000800000000000000
+      internalID: 39883252439326620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_134
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 10
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06ceca5d1978d920800000000000000
+      internalID: 3015293117509060111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_135
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 8
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636b07953f39b1630800000000000000
+      internalID: 3898872575806191158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_136
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 2
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 916b05685249f1130800000000000000
+      internalID: 3539710721024636441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_137
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 15
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e62f1a2b386a660800000000000000
+      internalID: 7396744241247055420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_138
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 11
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c13deb0021688160800000000000000
+      internalID: 7027974008778600900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_139
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 10
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbd9430c120ead770800000000000000
+      internalID: 8636461670999563709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_140
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 8
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f5a08bb9e116060800000000000000
+      internalID: 6944865754538467205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_141
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 0
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f61fc19422c02320800000000000000
+      internalID: 2531236452903098096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_142
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 4
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d180b267f4b8e51b0800000000000000
+      internalID: -5665938107784296419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_143
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 3
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a67bdbeb1299f9900800000000000000
+      internalID: 693441237851420522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_144
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 0
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b65f298ebb58610800000000000000
+      internalID: 1622909848309295877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_145
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 4
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 367389ea4b89338e0800000000000000
+      internalID: -1714859131307280541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_146
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 2
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06e3cb5fb223572e0800000000000000
+      internalID: -2128740084474954144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_147
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 6
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f869f142b41bddf0800000000000000
+      internalID: -154507006370551567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_148
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 485181275de7d4a50800000000000000
+      internalID: 6506996491827549572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_149
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 3
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e671f73e50e617b30800000000000000
+      internalID: 4283325692176701294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_150
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 0
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e615af36398ec270800000000000000
+      internalID: 8272700431615203042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_151
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 2
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff080633d3451d70800000000000000
+      internalID: 9013184803675574268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_152
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 0
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 749dc1c38a9eef730800000000000000
+      internalID: 4034919224942844231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_153
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 2
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9de0889725eeaed80800000000000000
+      internalID: -8220496131817730343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_154
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 4
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ef9f0ac3a836430800000000000000
+      internalID: 3775012905670016612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeavyBomber_155
+      rect:
+        serializedVersion: 2
+        x: 1646
+        y: 0
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1186ff11c57724d30800000000000000
+      internalID: 4414221822099154961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HeavyBomber_0: -2355100446163411404
+      HeavyBomber_1: -1556542454437325311
+      HeavyBomber_10: -6623633426585927248
+      HeavyBomber_100: 3191924984024306269
+      HeavyBomber_101: -4429345885970350661
+      HeavyBomber_102: 3500582147017618079
+      HeavyBomber_103: 3526216866352677832
+      HeavyBomber_104: 4689646029146492901
+      HeavyBomber_105: 6064550957752133613
+      HeavyBomber_106: 3919541274777008236
+      HeavyBomber_107: 2608639215331016814
+      HeavyBomber_108: 353066503942687171
+      HeavyBomber_109: 2798966229274513136
+      HeavyBomber_11: -3335023354285600337
+      HeavyBomber_110: -5849902929595416583
+      HeavyBomber_111: 2503258090721507989
+      HeavyBomber_112: -4741074282070218176
+      HeavyBomber_113: -5939343029462996551
+      HeavyBomber_114: -2193275141612422476
+      HeavyBomber_115: 3358517399685341454
+      HeavyBomber_116: -4949162606211991659
+      HeavyBomber_117: -8732407506892504294
+      HeavyBomber_118: -4642001560632653818
+      HeavyBomber_119: 3023009356882473402
+      HeavyBomber_12: -5552941066432009657
+      HeavyBomber_120: 6357168002444794973
+      HeavyBomber_121: 2502751026493045394
+      HeavyBomber_122: -1551179276321502936
+      HeavyBomber_123: 7856510854046492481
+      HeavyBomber_124: 7329003944262509289
+      HeavyBomber_125: -8436187476868522815
+      HeavyBomber_126: 2482459965057390369
+      HeavyBomber_127: -6842875907780880155
+      HeavyBomber_128: 1137140296877469526
+      HeavyBomber_129: 545638240292124678
+      HeavyBomber_13: -1450348946877842186
+      HeavyBomber_130: 1609860714407659986
+      HeavyBomber_131: -3013168298168512936
+      HeavyBomber_132: -8567162992980701047
+      HeavyBomber_133: 39883252439326620
+      HeavyBomber_134: 3015293117509060111
+      HeavyBomber_135: 3898872575806191158
+      HeavyBomber_136: 3539710721024636441
+      HeavyBomber_137: 7396744241247055420
+      HeavyBomber_138: 7027974008778600900
+      HeavyBomber_139: 8636461670999563709
+      HeavyBomber_14: -8429180523399745289
+      HeavyBomber_140: 6944865754538467205
+      HeavyBomber_141: 2531236452903098096
+      HeavyBomber_142: -5665938107784296419
+      HeavyBomber_143: 693441237851420522
+      HeavyBomber_144: 1622909848309295877
+      HeavyBomber_145: -1714859131307280541
+      HeavyBomber_146: -2128740084474954144
+      HeavyBomber_147: -154507006370551567
+      HeavyBomber_148: 6506996491827549572
+      HeavyBomber_149: 4283325692176701294
+      HeavyBomber_15: -2803930603082252293
+      HeavyBomber_150: 8272700431615203042
+      HeavyBomber_151: 9013184803675574268
+      HeavyBomber_152: 4034919224942844231
+      HeavyBomber_153: -8220496131817730343
+      HeavyBomber_154: 3775012905670016612
+      HeavyBomber_155: 4414221822099154961
+      HeavyBomber_16: -6775005530508080577
+      HeavyBomber_17: 4384252165309884701
+      HeavyBomber_18: 3714905297747909926
+      HeavyBomber_19: 3265639337027630110
+      HeavyBomber_2: -2136798733423993759
+      HeavyBomber_20: 8776719341061135406
+      HeavyBomber_21: 2864514867142877454
+      HeavyBomber_22: 1120003618681562927
+      HeavyBomber_23: -242864304960438099
+      HeavyBomber_24: -1461776541493935868
+      HeavyBomber_25: 9039342780540881312
+      HeavyBomber_26: -5972405927324376612
+      HeavyBomber_27: -801602573868838464
+      HeavyBomber_28: 5550624399789365180
+      HeavyBomber_29: -6647280400953201011
+      HeavyBomber_3: -8151532584946351657
+      HeavyBomber_30: 2453588951087361218
+      HeavyBomber_31: -5701900974650356848
+      HeavyBomber_32: 3883215513935321568
+      HeavyBomber_33: 1152414474030117692
+      HeavyBomber_34: 4641978779978565439
+      HeavyBomber_35: -7808814180444247597
+      HeavyBomber_36: 595553126741811825
+      HeavyBomber_37: 214259890841891894
+      HeavyBomber_38: 355996720577381461
+      HeavyBomber_39: -4578895867769298737
+      HeavyBomber_4: 8508045260531909923
+      HeavyBomber_40: 1976565671597795628
+      HeavyBomber_41: 1015711031120642601
+      HeavyBomber_42: -211634381758221040
+      HeavyBomber_43: -1181913032142424114
+      HeavyBomber_44: -1942759889355466270
+      HeavyBomber_45: -1998935397672096543
+      HeavyBomber_46: 3526856472408641065
+      HeavyBomber_47: -8246747193886329456
+      HeavyBomber_48: 7444592539447889579
+      HeavyBomber_49: -6905165797117830871
+      HeavyBomber_5: 122881662636015897
+      HeavyBomber_50: 7852192471463564787
+      HeavyBomber_51: 8246206126119070339
+      HeavyBomber_52: -4988611730025773258
+      HeavyBomber_53: -5518944564203338511
+      HeavyBomber_54: 1585980662861802145
+      HeavyBomber_55: -2288477664026698511
+      HeavyBomber_56: -2441647271550233669
+      HeavyBomber_57: 9203168724030534767
+      HeavyBomber_58: 6181704752405010360
+      HeavyBomber_59: 3946745980941290961
+      HeavyBomber_6: -5282819906590576695
+      HeavyBomber_60: 3851128566809256568
+      HeavyBomber_61: -8585873724964559779
+      HeavyBomber_62: -2939695441552885910
+      HeavyBomber_63: 8216437818183783996
+      HeavyBomber_64: 5304673248165331570
+      HeavyBomber_65: -5368091819207795858
+      HeavyBomber_66: 5008515545945942037
+      HeavyBomber_67: 2755161954327268830
+      HeavyBomber_68: 1317840231874417038
+      HeavyBomber_69: 5811870162448138177
+      HeavyBomber_7: 4195178293886686231
+      HeavyBomber_70: 1695489506332568854
+      HeavyBomber_71: 2590301907470529877
+      HeavyBomber_72: 6409664843761092177
+      HeavyBomber_73: -8377116216771307945
+      HeavyBomber_74: 3325955574536748995
+      HeavyBomber_75: 5345358905119653073
+      HeavyBomber_76: -2823198540499773316
+      HeavyBomber_77: 7271695408896405353
+      HeavyBomber_78: -2178353595181600817
+      HeavyBomber_79: -2347298691938926261
+      HeavyBomber_8: -5979772199580935801
+      HeavyBomber_80: 3387955194157859296
+      HeavyBomber_81: 4804364772526651644
+      HeavyBomber_82: 842088737269197719
+      HeavyBomber_83: -8142180758929826223
+      HeavyBomber_84: -2135610510970985825
+      HeavyBomber_85: -5663290514175333015
+      HeavyBomber_86: 7958138700205251343
+      HeavyBomber_87: -5662792881503858555
+      HeavyBomber_88: -4479315579287981143
+      HeavyBomber_89: -8471278077288740051
+      HeavyBomber_9: 320152111235597145
+      HeavyBomber_90: -2336206415421743675
+      HeavyBomber_91: 6782664046949425094
+      HeavyBomber_92: -5846190411660246129
+      HeavyBomber_93: -6409370643392999990
+      HeavyBomber_94: 3101486867698723077
+      HeavyBomber_95: 3268617187219103096
+      HeavyBomber_96: -9123462589582558240
+      HeavyBomber_97: -7097424803753155345
+      HeavyBomber_98: -3880136965256327255
+      HeavyBomber_99: -3278779350847104383
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

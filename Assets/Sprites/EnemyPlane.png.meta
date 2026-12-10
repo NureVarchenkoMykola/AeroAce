@@ -1,0 +1,1342 @@
+fileFormatVersion: 2
+guid: d7565f2fbaf20fc4f8d60bfce270872e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3334865718093442776
+    second: EnemyPlane_0
+  - first:
+      213: 6013963512056578847
+    second: EnemyPlane_1
+  - first:
+      213: -4406923443786289394
+    second: EnemyPlane_2
+  - first:
+      213: 8023894274923758272
+    second: EnemyPlane_3
+  - first:
+      213: 1310726473826494301
+    second: EnemyPlane_4
+  - first:
+      213: -7435770227252207306
+    second: EnemyPlane_5
+  - first:
+      213: 1326846152552342467
+    second: EnemyPlane_6
+  - first:
+      213: 6468020748483193110
+    second: EnemyPlane_7
+  - first:
+      213: -7478456891240030996
+    second: EnemyPlane_8
+  - first:
+      213: -8845287130230922403
+    second: EnemyPlane_9
+  - first:
+      213: -8134140287998950442
+    second: EnemyPlane_10
+  - first:
+      213: 1766281180513081125
+    second: EnemyPlane_11
+  - first:
+      213: -8246683846998050007
+    second: EnemyPlane_12
+  - first:
+      213: -5247879234427102561
+    second: EnemyPlane_13
+  - first:
+      213: 4802874533418239020
+    second: EnemyPlane_14
+  - first:
+      213: -8782611236337834021
+    second: EnemyPlane_15
+  - first:
+      213: 4874689185843686739
+    second: EnemyPlane_16
+  - first:
+      213: -8041520023610574381
+    second: EnemyPlane_17
+  - first:
+      213: 9085179874380854143
+    second: EnemyPlane_18
+  - first:
+      213: -8284029037065204671
+    second: EnemyPlane_19
+  - first:
+      213: -5258735407722824294
+    second: EnemyPlane_20
+  - first:
+      213: -4638137938290561689
+    second: EnemyPlane_21
+  - first:
+      213: -4363342264838569545
+    second: EnemyPlane_22
+  - first:
+      213: -6483752141971035756
+    second: EnemyPlane_23
+  - first:
+      213: -5231506373362617293
+    second: EnemyPlane_24
+  - first:
+      213: -6894931939851454923
+    second: EnemyPlane_25
+  - first:
+      213: 1859173219720083203
+    second: EnemyPlane_26
+  - first:
+      213: 1171494515598340088
+    second: EnemyPlane_27
+  - first:
+      213: 5598650842850087592
+    second: EnemyPlane_28
+  - first:
+      213: -14976363393149781
+    second: EnemyPlane_29
+  - first:
+      213: 384323069161224395
+    second: EnemyPlane_30
+  - first:
+      213: -7773159752335536590
+    second: EnemyPlane_31
+  - first:
+      213: 1260204176497300613
+    second: EnemyPlane_32
+  - first:
+      213: 7264974910904183646
+    second: EnemyPlane_33
+  - first:
+      213: -2386600314650080404
+    second: EnemyPlane_34
+  - first:
+      213: -6182823641398783048
+    second: EnemyPlane_35
+  - first:
+      213: -81312807880982214
+    second: EnemyPlane_36
+  - first:
+      213: -7345952810682973204
+    second: EnemyPlane_37
+  - first:
+      213: 8590551510576865355
+    second: EnemyPlane_38
+  - first:
+      213: 6362053062445641394
+    second: EnemyPlane_39
+  - first:
+      213: 7983827490817989739
+    second: EnemyPlane_40
+  - first:
+      213: 6349405696779680333
+    second: EnemyPlane_41
+  - first:
+      213: -8847146145246028630
+    second: EnemyPlane_42
+  - first:
+      213: -385377033294881438
+    second: EnemyPlane_43
+  - first:
+      213: 2666141206079343278
+    second: EnemyPlane_44
+  - first:
+      213: 5264145910206257511
+    second: EnemyPlane_45
+  - first:
+      213: -8895452327959563357
+    second: EnemyPlane_46
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EnemyPlane_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de6694a3b2d74e20800000000000000
+      internalID: 3334865718093442776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 167
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f130b4c63f3e57350800000000000000
+      internalID: 6013963512056578847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 47
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0fe6cc0a7677d2c0800000000000000
+      internalID: -4406923443786289394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_3
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 174
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c20f14a4599a5f60800000000000000
+      internalID: 8023894274923758272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_4
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 21
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d57e02e88c2a03210800000000000000
+      internalID: 1310726473826494301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_5
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 50
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 631e43def56dec890800000000000000
+      internalID: -7435770227252207306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_6
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 47
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3e97abb87e96210800000000000000
+      internalID: 1326846152552342467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_7
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 36
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61962390a9603c950800000000000000
+      internalID: 6468020748483193110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_8
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 66
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cecd099741f273890800000000000000
+      internalID: -7478456891240030996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_9
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 38
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53604a283a3f3580800000000000000
+      internalID: -8845287130230922403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_10
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 0
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d301ac218abd1f80800000000000000
+      internalID: -8134140287998950442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_11
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 137
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52790f12067138810800000000000000
+      internalID: 1766281180513081125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_12
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 6
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92bbab4ebb4ed8d80800000000000000
+      internalID: -8246683846998050007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_13
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 133
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9ad2d704a9cb27b0800000000000000
+      internalID: -5247879234427102561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_14
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 158
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c240a2101fc37a240800000000000000
+      internalID: 4802874533418239020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_15
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 179
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7aab1ec95ed1680800000000000000
+      internalID: -8782611236337834021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_16
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 162
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35da6a0ccff56a340800000000000000
+      internalID: 4874689185843686739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_17
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 176
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d93082f428c66090800000000000000
+      internalID: -8041520023610574381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_18
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 181
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f73bffcd5fa051e70800000000000000
+      internalID: 9085179874380854143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_19
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 143
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c05b04b77390d80800000000000000
+      internalID: -8284029037065204671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_20
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 148
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d79e632083507b0800000000000000
+      internalID: -5258735407722824294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_21
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 172
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76dade87e1602afb0800000000000000
+      internalID: -4638137938290561689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_22
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 157
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b149def35b4273c0800000000000000
+      internalID: -4363342264838569545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_23
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 162
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499632e77c51506a0800000000000000
+      internalID: -6483752141971035756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_24
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 158
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 334778fcba4f567b0800000000000000
+      internalID: -5231506373362617293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_25
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 158
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 536b8ae7ee74050a0800000000000000
+      internalID: -6894931939851454923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_26
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 166
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 307b559613c1dc910800000000000000
+      internalID: 1859173219720083203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_27
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 145
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ffae8a1e0cf14010800000000000000
+      internalID: 1171494515598340088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_28
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 140
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a25585574762bd40800000000000000
+      internalID: 5598650842850087592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_29
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 173
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba49ceba31bcacff0800000000000000
+      internalID: -14976363393149781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_30
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 163
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc8b7509bc3655500800000000000000
+      internalID: 384323069161224395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_31
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 80
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e4da3a360302490800000000000000
+      internalID: -7773159752335536590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_32
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 69
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584d59c85052d7110800000000000000
+      internalID: 1260204176497300613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_33
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 79
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5ba192a03062d460800000000000000
+      internalID: 7264974910904183646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_34
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 85
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b427898a711eed0800000000000000
+      internalID: -2386600314650080404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_35
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 80
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b3d989f7a2323aa0800000000000000
+      internalID: -6182823641398783048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_36
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 34
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a31809a9e6e1fdef0800000000000000
+      internalID: -81312807880982214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_37
+      rect:
+        serializedVersion: 2
+        x: 1986
+        y: 5
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce38576d6deed0a90800000000000000
+      internalID: -7345952810682973204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_38
+      rect:
+        serializedVersion: 2
+        x: 1994
+        y: 2
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4021ac8515c73770800000000000000
+      internalID: 8590551510576865355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_39
+      rect:
+        serializedVersion: 2
+        x: 1999
+        y: 30
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2be224d7d8d8a4850800000000000000
+      internalID: 6362053062445641394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_40
+      rect:
+        serializedVersion: 2
+        x: 2007
+        y: 17
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c54328dc04cce60800000000000000
+      internalID: 7983827490817989739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_41
+      rect:
+        serializedVersion: 2
+        x: 2018
+        y: 2
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4af46337de9d1850800000000000000
+      internalID: 6349405696779680333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_42
+      rect:
+        serializedVersion: 2
+        x: 2019
+        y: 3
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aacd4a0847f983580800000000000000
+      internalID: -8847146145246028630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_43
+      rect:
+        serializedVersion: 2
+        x: 2021
+        y: 21
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d5dd941add6aaf0800000000000000
+      internalID: -385377033294881438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_44
+      rect:
+        serializedVersion: 2
+        x: 2026
+        y: 0
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa04651d49000520800000000000000
+      internalID: 2666141206079343278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_45
+      rect:
+        serializedVersion: 2
+        x: 2033
+        y: 20
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7695baf80d00e0940800000000000000
+      internalID: 5264145910206257511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyPlane_46
+      rect:
+        serializedVersion: 2
+        x: 2042
+        y: 0
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a37c83ec310d8480800000000000000
+      internalID: -8895452327959563357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EnemyPlane_0: 3334865718093442776
+      EnemyPlane_1: 6013963512056578847
+      EnemyPlane_10: -8134140287998950442
+      EnemyPlane_11: 1766281180513081125
+      EnemyPlane_12: -8246683846998050007
+      EnemyPlane_13: -5247879234427102561
+      EnemyPlane_14: 4802874533418239020
+      EnemyPlane_15: -8782611236337834021
+      EnemyPlane_16: 4874689185843686739
+      EnemyPlane_17: -8041520023610574381
+      EnemyPlane_18: 9085179874380854143
+      EnemyPlane_19: -8284029037065204671
+      EnemyPlane_2: -4406923443786289394
+      EnemyPlane_20: -5258735407722824294
+      EnemyPlane_21: -4638137938290561689
+      EnemyPlane_22: -4363342264838569545
+      EnemyPlane_23: -6483752141971035756
+      EnemyPlane_24: -5231506373362617293
+      EnemyPlane_25: -6894931939851454923
+      EnemyPlane_26: 1859173219720083203
+      EnemyPlane_27: 1171494515598340088
+      EnemyPlane_28: 5598650842850087592
+      EnemyPlane_29: -14976363393149781
+      EnemyPlane_3: 8023894274923758272
+      EnemyPlane_30: 384323069161224395
+      EnemyPlane_31: -7773159752335536590
+      EnemyPlane_32: 1260204176497300613
+      EnemyPlane_33: 7264974910904183646
+      EnemyPlane_34: -2386600314650080404
+      EnemyPlane_35: -6182823641398783048
+      EnemyPlane_36: -81312807880982214
+      EnemyPlane_37: -7345952810682973204
+      EnemyPlane_38: 8590551510576865355
+      EnemyPlane_39: 6362053062445641394
+      EnemyPlane_4: 1310726473826494301
+      EnemyPlane_40: 7983827490817989739
+      EnemyPlane_41: 6349405696779680333
+      EnemyPlane_42: -8847146145246028630
+      EnemyPlane_43: -385377033294881438
+      EnemyPlane_44: 2666141206079343278
+      EnemyPlane_45: 5264145910206257511
+      EnemyPlane_46: -8895452327959563357
+      EnemyPlane_5: -7435770227252207306
+      EnemyPlane_6: 1326846152552342467
+      EnemyPlane_7: 6468020748483193110
+      EnemyPlane_8: -7478456891240030996
+      EnemyPlane_9: -8845287130230922403
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

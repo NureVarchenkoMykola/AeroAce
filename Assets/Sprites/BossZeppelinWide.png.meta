@@ -1,0 +1,1004 @@
+fileFormatVersion: 2
+guid: 2d00ce70585648d4fb43f27f587c65c7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8913264291686645081
+    second: BossZeppelinWide_0
+  - first:
+      213: 5358569989634378348
+    second: BossZeppelinWide_1
+  - first:
+      213: -3982923143622196728
+    second: BossZeppelinWide_2
+  - first:
+      213: -5681609910851167206
+    second: BossZeppelinWide_3
+  - first:
+      213: -1780167039850640723
+    second: BossZeppelinWide_4
+  - first:
+      213: -1428348487009124815
+    second: BossZeppelinWide_5
+  - first:
+      213: -6004128043875069255
+    second: BossZeppelinWide_6
+  - first:
+      213: -6086294247046176691
+    second: BossZeppelinWide_7
+  - first:
+      213: 3317564460460563456
+    second: BossZeppelinWide_8
+  - first:
+      213: 6077394757398904140
+    second: BossZeppelinWide_9
+  - first:
+      213: -2716677926387525873
+    second: BossZeppelinWide_10
+  - first:
+      213: 7757613197595453392
+    second: BossZeppelinWide_11
+  - first:
+      213: -8245692805465024524
+    second: BossZeppelinWide_12
+  - first:
+      213: 3712158150299017014
+    second: BossZeppelinWide_13
+  - first:
+      213: 6757353178652314104
+    second: BossZeppelinWide_14
+  - first:
+      213: 3771602701367756818
+    second: BossZeppelinWide_15
+  - first:
+      213: -7233246383817607375
+    second: BossZeppelinWide_16
+  - first:
+      213: -3018453130290548105
+    second: BossZeppelinWide_17
+  - first:
+      213: -7988331594161190383
+    second: BossZeppelinWide_18
+  - first:
+      213: 565311203836852852
+    second: BossZeppelinWide_19
+  - first:
+      213: 2651647830057779732
+    second: BossZeppelinWide_20
+  - first:
+      213: -6860812025144918338
+    second: BossZeppelinWide_21
+  - first:
+      213: 4654722929755030584
+    second: BossZeppelinWide_22
+  - first:
+      213: 1062991025756745624
+    second: BossZeppelinWide_23
+  - first:
+      213: -4052040419333660676
+    second: BossZeppelinWide_24
+  - first:
+      213: -4255618791093218339
+    second: BossZeppelinWide_25
+  - first:
+      213: 278980803298058234
+    second: BossZeppelinWide_26
+  - first:
+      213: 6972782339320929727
+    second: BossZeppelinWide_27
+  - first:
+      213: -5800094436072771918
+    second: BossZeppelinWide_28
+  - first:
+      213: -1303342312254077695
+    second: BossZeppelinWide_29
+  - first:
+      213: -8982371692104138628
+    second: BossZeppelinWide_30
+  - first:
+      213: -8729277133675918596
+    second: BossZeppelinWide_31
+  - first:
+      213: 9173812624413658221
+    second: BossZeppelinWide_32
+  - first:
+      213: 2883744511415853617
+    second: BossZeppelinWide_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BossZeppelinWide_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 0
+        width: 2693
+        height: 1530
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95df72716a642bb70800000000000000
+      internalID: 8913264291686645081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_1
+      rect:
+        serializedVersion: 2
+        x: 1595
+        y: 5
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ac930c3077d5a40800000000000000
+      internalID: 5358569989634378348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_2
+      rect:
+        serializedVersion: 2
+        x: 1603
+        y: 24
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80287b8d080d9b8c0800000000000000
+      internalID: -3982923143622196728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_3
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 39
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c906773edd621b0800000000000000
+      internalID: -5681609910851167206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_4
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 21
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa08dc42839b47e0800000000000000
+      internalID: -1780167039850640723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_5
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 0
+        width: 56
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13eba586e9c7d2ce0800000000000000
+      internalID: -1428348487009124815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_6
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 28
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b29dd6fa5d0daca0800000000000000
+      internalID: -6004128043875069255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_7
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 47
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d402f4ef0a3298ba0800000000000000
+      internalID: -6086294247046176691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_8
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 19
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00c5631bc4b5a0e20800000000000000
+      internalID: 3317564460460563456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_9
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 23
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d359a155e375450800000000000000
+      internalID: 6077394757398904140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_10
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 33
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07d68cc1db6c4ad0800000000000000
+      internalID: -2716677926387525873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_11
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 54
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d72f830a1498ab60800000000000000
+      internalID: 7757613197595453392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_12
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 49
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f7534bb41a619d80800000000000000
+      internalID: -8245692805465024524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_13
+      rect:
+        serializedVersion: 2
+        x: 1646
+        y: 39
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63fd4aa7b2c348330800000000000000
+      internalID: 3712158150299017014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_14
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 11
+        width: 49
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f98d6bf9e0f6cd50800000000000000
+      internalID: 6757353178652314104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_15
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 5
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 218cde09cac675430800000000000000
+      internalID: 3771602701367756818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_16
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 0
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1373cafbcb85e9b90800000000000000
+      internalID: -7233246383817607375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_17
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 8
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772bdd5dedc4c16d0800000000000000
+      internalID: -3018453130290548105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_18
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 10
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11a0ef53dbeb32190800000000000000
+      internalID: -7988331594161190383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_19
+      rect:
+        serializedVersion: 2
+        x: 1681
+        y: 6
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a7e347b8368d700800000000000000
+      internalID: 565311203836852852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_20
+      rect:
+        serializedVersion: 2
+        x: 1685
+        y: 0
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412870407ab8cc420800000000000000
+      internalID: 2651647830057779732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_21
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe328230df79c0a0800000000000000
+      internalID: -6860812025144918338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_22
+      rect:
+        serializedVersion: 2
+        x: 1696
+        y: 19
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8340ae3c7d5e89040800000000000000
+      internalID: 4654722929755030584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_23
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 16
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89fa8a9b4b080ce00800000000000000
+      internalID: 1062991025756745624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_24
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 0
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff971e05b244c7c0800000000000000
+      internalID: -4052040419333660676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_25
+      rect:
+        serializedVersion: 2
+        x: 1710
+        y: 6
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd35969b14101f4c0800000000000000
+      internalID: -4255618791093218339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_26
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 7
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: affdbbfff832fd300800000000000000
+      internalID: 278980803298058234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_27
+      rect:
+        serializedVersion: 2
+        x: 2656
+        y: 0
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd575f189c44c060800000000000000
+      internalID: 6972782339320929727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_28
+      rect:
+        serializedVersion: 2
+        x: 2686
+        y: 18
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bea92237dce18fa0800000000000000
+      internalID: -5800094436072771918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_29
+      rect:
+        serializedVersion: 2
+        x: 2687
+        y: 0
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1050c59821999ede0800000000000000
+      internalID: -1303342312254077695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_30
+      rect:
+        serializedVersion: 2
+        x: 2692
+        y: 11
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c70cb936984385380800000000000000
+      internalID: -8982371692104138628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_31
+      rect:
+        serializedVersion: 2
+        x: 2694
+        y: 0
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfa8e4552b06bd680800000000000000
+      internalID: -8729277133675918596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_32
+      rect:
+        serializedVersion: 2
+        x: 2695
+        y: 26
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c8b2a1afdef4f70800000000000000
+      internalID: 9173812624413658221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossZeppelinWide_33
+      rect:
+        serializedVersion: 2
+        x: 2698
+        y: 6
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 132ace9ba5e150820800000000000000
+      internalID: 2883744511415853617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BossZeppelinWide_0: 8913264291686645081
+      BossZeppelinWide_1: 5358569989634378348
+      BossZeppelinWide_10: -2716677926387525873
+      BossZeppelinWide_11: 7757613197595453392
+      BossZeppelinWide_12: -8245692805465024524
+      BossZeppelinWide_13: 3712158150299017014
+      BossZeppelinWide_14: 6757353178652314104
+      BossZeppelinWide_15: 3771602701367756818
+      BossZeppelinWide_16: -7233246383817607375
+      BossZeppelinWide_17: -3018453130290548105
+      BossZeppelinWide_18: -7988331594161190383
+      BossZeppelinWide_19: 565311203836852852
+      BossZeppelinWide_2: -3982923143622196728
+      BossZeppelinWide_20: 2651647830057779732
+      BossZeppelinWide_21: -6860812025144918338
+      BossZeppelinWide_22: 4654722929755030584
+      BossZeppelinWide_23: 1062991025756745624
+      BossZeppelinWide_24: -4052040419333660676
+      BossZeppelinWide_25: -4255618791093218339
+      BossZeppelinWide_26: 278980803298058234
+      BossZeppelinWide_27: 6972782339320929727
+      BossZeppelinWide_28: -5800094436072771918
+      BossZeppelinWide_29: -1303342312254077695
+      BossZeppelinWide_3: -5681609910851167206
+      BossZeppelinWide_30: -8982371692104138628
+      BossZeppelinWide_31: -8729277133675918596
+      BossZeppelinWide_32: 9173812624413658221
+      BossZeppelinWide_33: 2883744511415853617
+      BossZeppelinWide_4: -1780167039850640723
+      BossZeppelinWide_5: -1428348487009124815
+      BossZeppelinWide_6: -6004128043875069255
+      BossZeppelinWide_7: -6086294247046176691
+      BossZeppelinWide_8: 3317564460460563456
+      BossZeppelinWide_9: 6077394757398904140
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

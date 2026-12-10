@@ -1,0 +1,1550 @@
+fileFormatVersion: 2
+guid: cde79e097891f3f41b4bca73929015eb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7409762081345749451
+    second: ScoutPlane_0
+  - first:
+      213: 1698410143208293605
+    second: ScoutPlane_1
+  - first:
+      213: 6637593982317652471
+    second: ScoutPlane_2
+  - first:
+      213: -7576912569800596659
+    second: ScoutPlane_3
+  - first:
+      213: 3639961440248461365
+    second: ScoutPlane_4
+  - first:
+      213: -2724992245773392867
+    second: ScoutPlane_5
+  - first:
+      213: -3213628308139016547
+    second: ScoutPlane_6
+  - first:
+      213: -5710141768523598807
+    second: ScoutPlane_7
+  - first:
+      213: 4023435304845817981
+    second: ScoutPlane_8
+  - first:
+      213: -8605257539653799084
+    second: ScoutPlane_9
+  - first:
+      213: 4580334028002115552
+    second: ScoutPlane_10
+  - first:
+      213: -3286600716030385262
+    second: ScoutPlane_11
+  - first:
+      213: -7461552777121675762
+    second: ScoutPlane_12
+  - first:
+      213: 5497034434107880793
+    second: ScoutPlane_13
+  - first:
+      213: -7997401780293400076
+    second: ScoutPlane_14
+  - first:
+      213: -6718269062797081953
+    second: ScoutPlane_15
+  - first:
+      213: 250280208985218899
+    second: ScoutPlane_16
+  - first:
+      213: 6106584065740111249
+    second: ScoutPlane_17
+  - first:
+      213: -6096105772481609898
+    second: ScoutPlane_18
+  - first:
+      213: 154667446687637816
+    second: ScoutPlane_19
+  - first:
+      213: 5215897323054715643
+    second: ScoutPlane_20
+  - first:
+      213: 5788908557045301622
+    second: ScoutPlane_21
+  - first:
+      213: -1860733649251574763
+    second: ScoutPlane_22
+  - first:
+      213: -6027197001502682637
+    second: ScoutPlane_23
+  - first:
+      213: -152011583625715863
+    second: ScoutPlane_24
+  - first:
+      213: 1471800166056502135
+    second: ScoutPlane_25
+  - first:
+      213: 1649903685658946916
+    second: ScoutPlane_26
+  - first:
+      213: 2107116489658350042
+    second: ScoutPlane_27
+  - first:
+      213: -8535847470613434705
+    second: ScoutPlane_28
+  - first:
+      213: -2607052964792553905
+    second: ScoutPlane_29
+  - first:
+      213: 4621994941835952157
+    second: ScoutPlane_30
+  - first:
+      213: -3772152633831097469
+    second: ScoutPlane_31
+  - first:
+      213: -2834534040051648372
+    second: ScoutPlane_32
+  - first:
+      213: 6061333070381068898
+    second: ScoutPlane_33
+  - first:
+      213: -6159642545972375696
+    second: ScoutPlane_34
+  - first:
+      213: -986780475695335053
+    second: ScoutPlane_35
+  - first:
+      213: -5559316801915817717
+    second: ScoutPlane_36
+  - first:
+      213: -2678440606820509604
+    second: ScoutPlane_37
+  - first:
+      213: -3376645041905314759
+    second: ScoutPlane_38
+  - first:
+      213: -1594428383242717490
+    second: ScoutPlane_39
+  - first:
+      213: -5909502089961575917
+    second: ScoutPlane_40
+  - first:
+      213: 97952825715459343
+    second: ScoutPlane_41
+  - first:
+      213: -9013789225990605842
+    second: ScoutPlane_42
+  - first:
+      213: -8644533536427720022
+    second: ScoutPlane_43
+  - first:
+      213: 6972371586601327675
+    second: ScoutPlane_44
+  - first:
+      213: -1264073355435579225
+    second: ScoutPlane_45
+  - first:
+      213: -4284253910721535286
+    second: ScoutPlane_46
+  - first:
+      213: 7824971001388103533
+    second: ScoutPlane_47
+  - first:
+      213: -5191551406720279201
+    second: ScoutPlane_48
+  - first:
+      213: -5333421500841643840
+    second: ScoutPlane_49
+  - first:
+      213: 7193450897778799598
+    second: ScoutPlane_50
+  - first:
+      213: -4634117674323713542
+    second: ScoutPlane_51
+  - first:
+      213: -4819399905166089520
+    second: ScoutPlane_52
+  - first:
+      213: 2590585345408566135
+    second: ScoutPlane_53
+  - first:
+      213: 6500386625720346878
+    second: ScoutPlane_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ScoutPlane_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 2047
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc1c5c8ba53c4d660800000000000000
+      internalID: 7409762081345749451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_1
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 2041
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e4c9d4d607f19710800000000000000
+      internalID: 1698410143208293605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_2
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 2042
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f960573f887d1c50800000000000000
+      internalID: 6637593982317652471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_3
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 2031
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d43e7d6792669d690800000000000000
+      internalID: -7576912569800596659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_4
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 2041
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 538f02205adb38230800000000000000
+      internalID: 3639961440248461365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_5
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 2037
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d14abf67df1ee2ad0800000000000000
+      internalID: -2724992245773392867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_6
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 2035
+        width: 206
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9efb3d8416e663d0800000000000000
+      internalID: -3213628308139016547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_7
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 2038
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 924b70ea05081c0b0800000000000000
+      internalID: -5710141768523598807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_8
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 2033
+        width: 78
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d78b91ab71d16d730800000000000000
+      internalID: 4023435304845817981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_9
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 2033
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 453fe2c3cdbf39880800000000000000
+      internalID: -8605257539653799084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_10
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 2039
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef33b3e78d909f30800000000000000
+      internalID: 4580334028002115552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_11
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 2038
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 293e67adf06a362d0800000000000000
+      internalID: -3286600716030385262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_12
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 2036
+        width: 24
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0645de384d337890800000000000000
+      internalID: -7461552777121675762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_13
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 2042
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 955371b71b3694c40800000000000000
+      internalID: 5497034434107880793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_14
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 2036
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f9098fe375830190800000000000000
+      internalID: -7997401780293400076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_15
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 2037
+        width: 31
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f92cb7ed1e9e3c2a0800000000000000
+      internalID: -6718269062797081953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_16
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 2024
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35fdfd6268c297300800000000000000
+      internalID: 250280208985218899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_17
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 2032
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19dff7d8ad1feb450800000000000000
+      internalID: 6106584065740111249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_18
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 2030
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f76063918466ba0800000000000000
+      internalID: -6096105772481609898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_19
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 2027
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 831222a293d752200800000000000000
+      internalID: 154667446687637816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_20
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 2029
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf25695faf6926840800000000000000
+      internalID: 5215897323054715643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_21
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 2032
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67187e369a5565050800000000000000
+      internalID: 5788908557045301622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_22
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 2034
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c5eb6ca985d26e0800000000000000
+      internalID: -1860733649251574763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_23
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 2032
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f11226b2481b5ca0800000000000000
+      internalID: -6027197001502682637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_24
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 2020
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f9e342542f3edf0800000000000000
+      internalID: -152011583625715863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_25
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 2018
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773a82ef372ec6410800000000000000
+      internalID: 1471800166056502135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_26
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2026
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46d2f4919a2a5e610800000000000000
+      internalID: 1649903685658946916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_27
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 2016
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad9347a884bfd3d10800000000000000
+      internalID: 2107116489658350042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_28
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 2019
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fae6b2943f39a8980800000000000000
+      internalID: -8535847470613434705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_29
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 2021
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4e29ea2423e1dbd0800000000000000
+      internalID: -2607052964792553905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_30
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 2020
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d10c8c549ef942040800000000000000
+      internalID: 4621994941835952157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_31
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 2016
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38b71fd4a2f96abc0800000000000000
+      internalID: -3772152633831097469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_32
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 2014
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c88f7fefe46b9a8d0800000000000000
+      internalID: -2834534040051648372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_33
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 2017
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262346d205e2e1450800000000000000
+      internalID: 6061333070381068898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_34
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 2013
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07f0fe75dbd848aa0800000000000000
+      internalID: -6159642545972375696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_35
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 2014
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37973e2b2604e42f0800000000000000
+      internalID: -986780475695335053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_36
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 2005
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0172fbb2d659d2b0800000000000000
+      internalID: -5559316801915817717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_37
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 2008
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c585b76857444dad0800000000000000
+      internalID: -2678440606820509604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_38
+      rect:
+        serializedVersion: 2
+        x: 1417
+        y: 2005
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93456a0893fb321d0800000000000000
+      internalID: -3376645041905314759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_39
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 1998
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec6740545d37fd9e0800000000000000
+      internalID: -1594428383242717490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_40
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 1995
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a6968b82b3dfda0800000000000000
+      internalID: -5909502089961575917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_41
+      rect:
+        serializedVersion: 2
+        x: 1383
+        y: 1992
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f050485739ffb5100800000000000000
+      internalID: 97952825715459343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_42
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 1997
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee33690c47698e280800000000000000
+      internalID: -9013789225990605842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_43
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 1983
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa24640ac82780880800000000000000
+      internalID: -8644533536427720022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_44
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 1990
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3c166d4407d2c060800000000000000
+      internalID: 6972371586601327675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_45
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 1984
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a8e9370bfb157ee0800000000000000
+      internalID: -1264073355435579225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_46
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 1987
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac26dd364c54b84c0800000000000000
+      internalID: -4284253910721535286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_47
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 1984
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d677873daa1e79c60800000000000000
+      internalID: 7824971001388103533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_48
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 1982
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5d12496087e3f7b0800000000000000
+      internalID: -5191551406720279201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_49
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1989
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c037e41761ebf5b0800000000000000
+      internalID: -5333421500841643840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_50
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 1980
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee3f15f9a7544d360800000000000000
+      internalID: 7193450897778799598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_51
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1940
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af1639e178e40bfb0800000000000000
+      internalID: -4634117674323713542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_52
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 69
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d2260e025d0e1db0800000000000000
+      internalID: -4819399905166089520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_53
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 0
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773096965ab93f320800000000000000
+      internalID: 2590585345408566135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutPlane_54
+      rect:
+        serializedVersion: 2
+        x: 2019
+        y: 7
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef8e2c01233063a50800000000000000
+      internalID: 6500386625720346878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ScoutPlane_0: 7409762081345749451
+      ScoutPlane_1: 1698410143208293605
+      ScoutPlane_10: 4580334028002115552
+      ScoutPlane_11: -3286600716030385262
+      ScoutPlane_12: -7461552777121675762
+      ScoutPlane_13: 5497034434107880793
+      ScoutPlane_14: -7997401780293400076
+      ScoutPlane_15: -6718269062797081953
+      ScoutPlane_16: 250280208985218899
+      ScoutPlane_17: 6106584065740111249
+      ScoutPlane_18: -6096105772481609898
+      ScoutPlane_19: 154667446687637816
+      ScoutPlane_2: 6637593982317652471
+      ScoutPlane_20: 5215897323054715643
+      ScoutPlane_21: 5788908557045301622
+      ScoutPlane_22: -1860733649251574763
+      ScoutPlane_23: -6027197001502682637
+      ScoutPlane_24: -152011583625715863
+      ScoutPlane_25: 1471800166056502135
+      ScoutPlane_26: 1649903685658946916
+      ScoutPlane_27: 2107116489658350042
+      ScoutPlane_28: -8535847470613434705
+      ScoutPlane_29: -2607052964792553905
+      ScoutPlane_3: -7576912569800596659
+      ScoutPlane_30: 4621994941835952157
+      ScoutPlane_31: -3772152633831097469
+      ScoutPlane_32: -2834534040051648372
+      ScoutPlane_33: 6061333070381068898
+      ScoutPlane_34: -6159642545972375696
+      ScoutPlane_35: -986780475695335053
+      ScoutPlane_36: -5559316801915817717
+      ScoutPlane_37: -2678440606820509604
+      ScoutPlane_38: -3376645041905314759
+      ScoutPlane_39: -1594428383242717490
+      ScoutPlane_4: 3639961440248461365
+      ScoutPlane_40: -5909502089961575917
+      ScoutPlane_41: 97952825715459343
+      ScoutPlane_42: -9013789225990605842
+      ScoutPlane_43: -8644533536427720022
+      ScoutPlane_44: 6972371586601327675
+      ScoutPlane_45: -1264073355435579225
+      ScoutPlane_46: -4284253910721535286
+      ScoutPlane_47: 7824971001388103533
+      ScoutPlane_48: -5191551406720279201
+      ScoutPlane_49: -5333421500841643840
+      ScoutPlane_5: -2724992245773392867
+      ScoutPlane_50: 7193450897778799598
+      ScoutPlane_51: -4634117674323713542
+      ScoutPlane_52: -4819399905166089520
+      ScoutPlane_53: 2590585345408566135
+      ScoutPlane_54: 6500386625720346878
+      ScoutPlane_6: -3213628308139016547
+      ScoutPlane_7: -5710141768523598807
+      ScoutPlane_8: 4023435304845817981
+      ScoutPlane_9: -8605257539653799084
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

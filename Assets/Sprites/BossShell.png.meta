@@ -1,0 +1,2980 @@
+fileFormatVersion: 2
+guid: 41657a15337675343af24811fd394044
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7049501584361391351
+    second: BossShell_0
+  - first:
+      213: -1701625988287892629
+    second: BossShell_1
+  - first:
+      213: 1028211482648598478
+    second: BossShell_2
+  - first:
+      213: 4020076111578786871
+    second: BossShell_3
+  - first:
+      213: -4838751790441501615
+    second: BossShell_4
+  - first:
+      213: 6066517730996487
+    second: BossShell_5
+  - first:
+      213: -2973002723726576399
+    second: BossShell_6
+  - first:
+      213: -7995068931695370358
+    second: BossShell_7
+  - first:
+      213: -4451635954439628356
+    second: BossShell_8
+  - first:
+      213: -1065810117727049906
+    second: BossShell_9
+  - first:
+      213: -5086704014078871890
+    second: BossShell_10
+  - first:
+      213: -2732135574166765730
+    second: BossShell_11
+  - first:
+      213: 1530608091044289638
+    second: BossShell_12
+  - first:
+      213: 6097060628692447320
+    second: BossShell_13
+  - first:
+      213: 286833329467992180
+    second: BossShell_14
+  - first:
+      213: 7551748075833402277
+    second: BossShell_15
+  - first:
+      213: -3521696190266152150
+    second: BossShell_16
+  - first:
+      213: 7848136446275980602
+    second: BossShell_17
+  - first:
+      213: 2850733467364458583
+    second: BossShell_18
+  - first:
+      213: 1760229034205273779
+    second: BossShell_19
+  - first:
+      213: 1460400081513475617
+    second: BossShell_20
+  - first:
+      213: -840472725425807124
+    second: BossShell_21
+  - first:
+      213: 3240627083226494743
+    second: BossShell_22
+  - first:
+      213: 1583011830790291477
+    second: BossShell_23
+  - first:
+      213: -6274789069264504034
+    second: BossShell_24
+  - first:
+      213: -7564295365781688735
+    second: BossShell_25
+  - first:
+      213: 121267238538457825
+    second: BossShell_26
+  - first:
+      213: -402295923772173573
+    second: BossShell_27
+  - first:
+      213: 4709591380031651110
+    second: BossShell_28
+  - first:
+      213: 3219624480642685015
+    second: BossShell_29
+  - first:
+      213: -7957414562691604970
+    second: BossShell_30
+  - first:
+      213: 8772272191067322498
+    second: BossShell_31
+  - first:
+      213: 6349737030842672199
+    second: BossShell_32
+  - first:
+      213: -1188385867323563580
+    second: BossShell_33
+  - first:
+      213: -7071509661363622473
+    second: BossShell_34
+  - first:
+      213: -7963948616553643334
+    second: BossShell_35
+  - first:
+      213: 3097509332051384763
+    second: BossShell_36
+  - first:
+      213: -8165666819657710875
+    second: BossShell_37
+  - first:
+      213: -4266450448405316120
+    second: BossShell_38
+  - first:
+      213: 6402969621139895826
+    second: BossShell_39
+  - first:
+      213: -4572709210763271413
+    second: BossShell_40
+  - first:
+      213: -3816222381866430216
+    second: BossShell_41
+  - first:
+      213: 8248126449875174891
+    second: BossShell_42
+  - first:
+      213: -2979694030100503244
+    second: BossShell_43
+  - first:
+      213: 7088850303981467491
+    second: BossShell_44
+  - first:
+      213: 7226755992292848745
+    second: BossShell_45
+  - first:
+      213: -1463903750430684305
+    second: BossShell_46
+  - first:
+      213: 5349210734929500607
+    second: BossShell_47
+  - first:
+      213: -4595386707770069504
+    second: BossShell_48
+  - first:
+      213: 8360248083713419141
+    second: BossShell_49
+  - first:
+      213: -1477194417653078805
+    second: BossShell_50
+  - first:
+      213: -1274658468272600220
+    second: BossShell_51
+  - first:
+      213: -1119176604429865976
+    second: BossShell_52
+  - first:
+      213: -4091152690678540714
+    second: BossShell_53
+  - first:
+      213: -2782868973841132595
+    second: BossShell_54
+  - first:
+      213: 4124281536949579852
+    second: BossShell_55
+  - first:
+      213: -293976519315294178
+    second: BossShell_56
+  - first:
+      213: -7780788266721815495
+    second: BossShell_57
+  - first:
+      213: 8601182954087030184
+    second: BossShell_58
+  - first:
+      213: 4378218547740549082
+    second: BossShell_59
+  - first:
+      213: -5887480881175189019
+    second: BossShell_60
+  - first:
+      213: -7776859317581745178
+    second: BossShell_61
+  - first:
+      213: -5619006497120944203
+    second: BossShell_62
+  - first:
+      213: -2745530138639251317
+    second: BossShell_63
+  - first:
+      213: -5817304026726084135
+    second: BossShell_64
+  - first:
+      213: 4274913324803735777
+    second: BossShell_65
+  - first:
+      213: -7909011630834225471
+    second: BossShell_66
+  - first:
+      213: 3828761996479173434
+    second: BossShell_67
+  - first:
+      213: 4706804800927761180
+    second: BossShell_68
+  - first:
+      213: 6272540763237667894
+    second: BossShell_69
+  - first:
+      213: 1015084706539239497
+    second: BossShell_70
+  - first:
+      213: 2062089158587661288
+    second: BossShell_71
+  - first:
+      213: 3312157902676315810
+    second: BossShell_72
+  - first:
+      213: -3059997094796910687
+    second: BossShell_73
+  - first:
+      213: -7125990046923944885
+    second: BossShell_74
+  - first:
+      213: 5729725643430574416
+    second: BossShell_75
+  - first:
+      213: -5244349657971230398
+    second: BossShell_76
+  - first:
+      213: -2527623636036044276
+    second: BossShell_77
+  - first:
+      213: -8357092618612208104
+    second: BossShell_78
+  - first:
+      213: 2073603197652288283
+    second: BossShell_79
+  - first:
+      213: -9004913357444015221
+    second: BossShell_80
+  - first:
+      213: -984051937670942098
+    second: BossShell_81
+  - first:
+      213: -8644323760179822597
+    second: BossShell_82
+  - first:
+      213: -8063527571461163067
+    second: BossShell_83
+  - first:
+      213: 1996943788124672082
+    second: BossShell_84
+  - first:
+      213: 1830337996640479796
+    second: BossShell_85
+  - first:
+      213: 6457438716409656896
+    second: BossShell_86
+  - first:
+      213: -2358647988148548482
+    second: BossShell_87
+  - first:
+      213: -1333473383497906434
+    second: BossShell_88
+  - first:
+      213: 8499697205197985815
+    second: BossShell_89
+  - first:
+      213: -3783529384440288737
+    second: BossShell_90
+  - first:
+      213: 114536357769755265
+    second: BossShell_91
+  - first:
+      213: -2018561054744063142
+    second: BossShell_92
+  - first:
+      213: 4699081186427541797
+    second: BossShell_93
+  - first:
+      213: 2465630838088809512
+    second: BossShell_94
+  - first:
+      213: -3039050545325171512
+    second: BossShell_95
+  - first:
+      213: -4783442504122499471
+    second: BossShell_96
+  - first:
+      213: -3313883508608442457
+    second: BossShell_97
+  - first:
+      213: 6109613334002020342
+    second: BossShell_98
+  - first:
+      213: 4218278019231903253
+    second: BossShell_99
+  - first:
+      213: -5273236437182497689
+    second: BossShell_100
+  - first:
+      213: -1312374283427024204
+    second: BossShell_101
+  - first:
+      213: -1306137747430319278
+    second: BossShell_102
+  - first:
+      213: 1334999201606457751
+    second: BossShell_103
+  - first:
+      213: -8432671008350755256
+    second: BossShell_104
+  - first:
+      213: 7084583549729749479
+    second: BossShell_105
+  - first:
+      213: -3167164686790229397
+    second: BossShell_106
+  - first:
+      213: 2875843292947060257
+    second: BossShell_107
+  - first:
+      213: -5185990509773623993
+    second: BossShell_108
+  - first:
+      213: -226417421128849404
+    second: BossShell_109
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BossShell_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1612
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90bf59ca8a32b2e90800000000000000
+      internalID: -7049501584361391351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_1
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 1909
+        width: 240
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b63f683ed2c9268e0800000000000000
+      internalID: -1701625988287892629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_2
+      rect:
+        serializedVersion: 2
+        x: 1580
+        y: 1376
+        width: 467
+        height: 672
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec75f3155e0f44e00800000000000000
+      internalID: 1028211482648598478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_3
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 2028
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73cefa89ced2ac730800000000000000
+      internalID: 4020076111578786871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_4
+      rect:
+        serializedVersion: 2
+        x: 1947
+        y: 1953
+        width: 101
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15ce27622ec49dcb0800000000000000
+      internalID: -4838751790441501615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_5
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 2039
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701316a377d851000800000000000000
+      internalID: 6066517730996487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_6
+      rect:
+        serializedVersion: 2
+        x: 1955
+        y: 2034
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f4320046c5cdb6d0800000000000000
+      internalID: -2973002723726576399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_7
+      rect:
+        serializedVersion: 2
+        x: 1959
+        y: 2041
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f19839a2fcb0190800000000000000
+      internalID: -7995068931695370358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_8
+      rect:
+        serializedVersion: 2
+        x: 1932
+        y: 2010
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb9d44a6fac9832c0800000000000000
+      internalID: -4451635954439628356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_9
+      rect:
+        serializedVersion: 2
+        x: 1941
+        y: 2025
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e47acd6485b7531f0800000000000000
+      internalID: -1065810117727049906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_10
+      rect:
+        serializedVersion: 2
+        x: 1942
+        y: 2017
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea6764356a56869b0800000000000000
+      internalID: -5086704014078871890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_11
+      rect:
+        serializedVersion: 2
+        x: 1963
+        y: 2025
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5ff497bb21851ad0800000000000000
+      internalID: -2732135574166765730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_12
+      rect:
+        serializedVersion: 2
+        x: 1969
+        y: 2015
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c980503ffcd3510800000000000000
+      internalID: 1530608091044289638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_13
+      rect:
+        serializedVersion: 2
+        x: 1975
+        y: 2026
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 850bb33965c1d9450800000000000000
+      internalID: 6097060628692447320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_14
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 1990
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 478aea8b4690bf300800000000000000
+      internalID: 286833329467992180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_15
+      rect:
+        serializedVersion: 2
+        x: 1243
+        y: 1984
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a32a453dd23dc860800000000000000
+      internalID: 7551748075833402277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_16
+      rect:
+        serializedVersion: 2
+        x: 1931
+        y: 2002
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2be65449fb602fc0800000000000000
+      internalID: -3521696190266152150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_17
+      rect:
+        serializedVersion: 2
+        x: 1935
+        y: 1978
+        width: 27
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d8315448e2aec60800000000000000
+      internalID: 7848136446275980602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_18
+      rect:
+        serializedVersion: 2
+        x: 1962
+        y: 1984
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75083971cf6df8720800000000000000
+      internalID: 2850733467364458583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_19
+      rect:
+        serializedVersion: 2
+        x: 1964
+        y: 2005
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3be52230bf69d6810800000000000000
+      internalID: 1760229034205273779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_20
+      rect:
+        serializedVersion: 2
+        x: 1976
+        y: 2006
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12eef88f222644410800000000000000
+      internalID: 1460400081513475617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_21
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 2009
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0279d528a0654f0800000000000000
+      internalID: -840472725425807124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_22
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 1895
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 717b931a92509fc20800000000000000
+      internalID: 3240627083226494743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_23
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 1891
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5100f797fdcf7f510800000000000000
+      internalID: 1583011830790291477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_24
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 1060
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b3cf536987be8a0800000000000000
+      internalID: -6274789069264504034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_25
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 750
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16ee2723179360790800000000000000
+      internalID: -7564295365781688735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_26
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 746
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e23af339e3dea100800000000000000
+      internalID: 121267238538457825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_27
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 737
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf2d8f02df1ca6af0800000000000000
+      internalID: -402295923772173573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_28
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 732
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d370c5864db5140800000000000000
+      internalID: 4709591380031651110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_29
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 697
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 758dbd628676eac20800000000000000
+      internalID: 3219624480642685015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_30
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 700
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e1f3c8d95919190800000000000000
+      internalID: -7957414562691604970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_31
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 693
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 288fa9d841f5db970800000000000000
+      internalID: 8772272191067322498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_32
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 697
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 744658cef2cce1850800000000000000
+      internalID: 6349737030842672199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_33
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 690
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c1a51a9951028fe0800000000000000
+      internalID: -1188385867323563580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_34
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 685
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bdada0fd63fcdd90800000000000000
+      internalID: -7071509661363622473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_35
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 685
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab24bd49dee5a7190800000000000000
+      internalID: -7963948616553643334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_36
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 671
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb9516183509cfa20800000000000000
+      internalID: 3097509332051384763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_37
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 676
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e2cb148a49bdae80800000000000000
+      internalID: -8165666819657710875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_38
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 672
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8edbefafbe58ac4c0800000000000000
+      internalID: -4266450448405316120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_39
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 669
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21639af22faebd850800000000000000
+      internalID: 6402969621139895826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_40
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 678
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b036c4733397a80c0800000000000000
+      internalID: -4572709210763271413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_41
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 666
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f0d4f086fd0a0bc0800000000000000
+      internalID: -3816222381866430216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_42
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 635
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be540534e4b377270800000000000000
+      internalID: 8248126449875174891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_43
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 666
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 435e184111006a6d0800000000000000
+      internalID: -2979694030100503244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_44
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 637
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3673cba0bc7a06260800000000000000
+      internalID: 7088850303981467491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_45
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 620
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9647a0739489a4460800000000000000
+      internalID: 7226755992292848745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_46
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 621
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b873a8b4b2fabe0800000000000000
+      internalID: -1463903750430684305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_47
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 612
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb9dd2472d63c3a40800000000000000
+      internalID: 5349210734929500607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_48
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 613
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00e20ddf228e930c0800000000000000
+      internalID: -4595386707770069504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_49
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 607
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587e0ef6651950470800000000000000
+      internalID: 8360248083713419141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_50
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 587
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be4299fe083ff7be0800000000000000
+      internalID: -1477194417653078805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_51
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 584
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b0ba460e08f4ee0800000000000000
+      internalID: -1274658468272600220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_52
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 584
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80ca704dec2e770f0800000000000000
+      internalID: -1119176604429865976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_53
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 579
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656d83ebd4e4937c0800000000000000
+      internalID: -4091152690678540714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_54
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 579
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc35ebd99634169d0800000000000000
+      internalID: -2782868973841132595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_55
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 553
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c40f49bd4346c3930800000000000000
+      internalID: 4124281536949579852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_56
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 559
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18f7e9c9e59bebf0800000000000000
+      internalID: -293976519315294178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_57
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 555
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 934d489bb46150490800000000000000
+      internalID: -7780788266721815495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_58
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 547
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad9082635a8d5770800000000000000
+      internalID: 8601182954087030184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_59
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 542
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adf1a17829e82cc30800000000000000
+      internalID: 4378218547740549082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_60
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 546
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e926afe4577b4ea0800000000000000
+      internalID: -5887480881175189019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_61
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 519
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e37a5b77ab031490800000000000000
+      internalID: -7776859317581745178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_62
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 516
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf7e749c574502b0800000000000000
+      internalID: -5619006497120944203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_63
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 506
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b884746a2eae5e9d0800000000000000
+      internalID: -2745530138639251317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_64
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 227
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d1da802fc8c44fa0800000000000000
+      internalID: -5817304026726084135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_65
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 119
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e0c28af40b835b30800000000000000
+      internalID: 4274913324803735777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_66
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 112
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce61b353db8d3290800000000000000
+      internalID: -7909011630834225471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_67
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 126
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3318a900ce722530800000000000000
+      internalID: 3828761996479173434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_68
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 117
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c13076a570ee15140800000000000000
+      internalID: 4706804800927761180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_69
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 98
+        width: 27
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63450ff379a8c0750800000000000000
+      internalID: 6272540763237667894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_70
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 124
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 948f336992e461e00800000000000000
+      internalID: 1015084706539239497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_71
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 110
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eb3dc01a230e9c10800000000000000
+      internalID: 2062089158587661288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_72
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 112
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae460d501627fd20800000000000000
+      internalID: 3312157902676315810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_73
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 114
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1af17e6dad4b885d0800000000000000
+      internalID: -3059997094796910687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_74
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 111
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4c0124bec56b1d90800000000000000
+      internalID: -7125990046923944885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_75
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 108
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05930258d13148f40800000000000000
+      internalID: 5729725643430574416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_76
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 109
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 249fea695c35837b0800000000000000
+      internalID: -5244349657971230398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_77
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 0
+        width: 304
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ab038e1b31cecd0800000000000000
+      internalID: -2527623636036044276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_78
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 101
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81e84988a84a50c80800000000000000
+      internalID: -8357092618612208104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_79
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 98
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b13cd213f1be6cc10800000000000000
+      internalID: 2073603197652288283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_80
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 99
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b1160f20f180380800000000000000
+      internalID: -9004913357444015221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_81
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 100
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e62b696f9f1f752f0800000000000000
+      internalID: -984051937670942098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_82
+      rect:
+        serializedVersion: 2
+        x: 1945
+        y: 0
+        width: 103
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff3307f651390880800000000000000
+      internalID: -8644323760179822597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_83
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 74
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c73d7a6568981090800000000000000
+      internalID: -8063527571461163067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_84
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 56
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25018978bc196bb10800000000000000
+      internalID: 1996943788124672082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_85
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 62
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ae7acd5baa66910800000000000000
+      internalID: 1830337996640479796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_86
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 63
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046b372bc4e6d9950800000000000000
+      internalID: 6457438716409656896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_87
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 49
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c4734c626644fd0800000000000000
+      internalID: -2358647988148548482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_88
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 46
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef64b23d50d8e7de0800000000000000
+      internalID: -1333473383497906434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_89
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 42
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718d436239df4f570800000000000000
+      internalID: 8499697205197985815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_90
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 34
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1a2f2322143e7bc0800000000000000
+      internalID: -3783529384440288737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_91
+      rect:
+        serializedVersion: 2
+        x: 1808
+        y: 39
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18abbb6e53ae69100800000000000000
+      internalID: 114536357769755265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_92
+      rect:
+        serializedVersion: 2
+        x: 1968
+        y: 0
+        width: 80
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a53da8e5a61acf3e0800000000000000
+      internalID: -2018561054744063142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_93
+      rect:
+        serializedVersion: 2
+        x: 2015
+        y: 37
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5291cb7317d763140800000000000000
+      internalID: 4699081186427541797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_94
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 15
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c388b0f2ea73220800000000000000
+      internalID: 2465630838088809512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_95
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 16
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cc9f6f61af13d5d0800000000000000
+      internalID: -3039050545325171512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_96
+      rect:
+        serializedVersion: 2
+        x: 1788
+        y: 22
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ef542e26ccd9db0800000000000000
+      internalID: -4783442504122499471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_97
+      rect:
+        serializedVersion: 2
+        x: 1975
+        y: 24
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7af5e52b188b202d0800000000000000
+      internalID: -3313883508608442457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_98
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff2e2805f4b9c450800000000000000
+      internalID: 6109613334002020342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_99
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 0
+        width: 39
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51ee72452855a8a30800000000000000
+      internalID: 4218278019231903253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_100
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 0
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c37113663b1d6b0800000000000000
+      internalID: -5273236437182497689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_101
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 8
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b279ffda8289cde0800000000000000
+      internalID: -1312374283427024204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_102
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 10
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25bdfa093aaafdde0800000000000000
+      internalID: -1306137747430319278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_103
+      rect:
+        serializedVersion: 2
+        x: 1975
+        y: 15
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 799de2363bed68210800000000000000
+      internalID: 1334999201606457751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_104
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 846a487656229fa80800000000000000
+      internalID: -8432671008350755256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_105
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 2
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e9b737e33f715260800000000000000
+      internalID: 7084583549729749479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_106
+      rect:
+        serializedVersion: 2
+        x: 1803
+        y: 4
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6205ba6f78fb04d0800000000000000
+      internalID: -3167164686790229397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_107
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 4
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1269cc1fc3c09e720800000000000000
+      internalID: 2875843292947060257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_108
+      rect:
+        serializedVersion: 2
+        x: 1841
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74d6560ab19a708b0800000000000000
+      internalID: -5185990509773623993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BossShell_109
+      rect:
+        serializedVersion: 2
+        x: 1969
+        y: 2
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408a7aa1e8a9bdcf0800000000000000
+      internalID: -226417421128849404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BossShell_0: -7049501584361391351
+      BossShell_1: -1701625988287892629
+      BossShell_10: -5086704014078871890
+      BossShell_100: -5273236437182497689
+      BossShell_101: -1312374283427024204
+      BossShell_102: -1306137747430319278
+      BossShell_103: 1334999201606457751
+      BossShell_104: -8432671008350755256
+      BossShell_105: 7084583549729749479
+      BossShell_106: -3167164686790229397
+      BossShell_107: 2875843292947060257
+      BossShell_108: -5185990509773623993
+      BossShell_109: -226417421128849404
+      BossShell_11: -2732135574166765730
+      BossShell_12: 1530608091044289638
+      BossShell_13: 6097060628692447320
+      BossShell_14: 286833329467992180
+      BossShell_15: 7551748075833402277
+      BossShell_16: -3521696190266152150
+      BossShell_17: 7848136446275980602
+      BossShell_18: 2850733467364458583
+      BossShell_19: 1760229034205273779
+      BossShell_2: 1028211482648598478
+      BossShell_20: 1460400081513475617
+      BossShell_21: -840472725425807124
+      BossShell_22: 3240627083226494743
+      BossShell_23: 1583011830790291477
+      BossShell_24: -6274789069264504034
+      BossShell_25: -7564295365781688735
+      BossShell_26: 121267238538457825
+      BossShell_27: -402295923772173573
+      BossShell_28: 4709591380031651110
+      BossShell_29: 3219624480642685015
+      BossShell_3: 4020076111578786871
+      BossShell_30: -7957414562691604970
+      BossShell_31: 8772272191067322498
+      BossShell_32: 6349737030842672199
+      BossShell_33: -1188385867323563580
+      BossShell_34: -7071509661363622473
+      BossShell_35: -7963948616553643334
+      BossShell_36: 3097509332051384763
+      BossShell_37: -8165666819657710875
+      BossShell_38: -4266450448405316120
+      BossShell_39: 6402969621139895826
+      BossShell_4: -4838751790441501615
+      BossShell_40: -4572709210763271413
+      BossShell_41: -3816222381866430216
+      BossShell_42: 8248126449875174891
+      BossShell_43: -2979694030100503244
+      BossShell_44: 7088850303981467491
+      BossShell_45: 7226755992292848745
+      BossShell_46: -1463903750430684305
+      BossShell_47: 5349210734929500607
+      BossShell_48: -4595386707770069504
+      BossShell_49: 8360248083713419141
+      BossShell_5: 6066517730996487
+      BossShell_50: -1477194417653078805
+      BossShell_51: -1274658468272600220
+      BossShell_52: -1119176604429865976
+      BossShell_53: -4091152690678540714
+      BossShell_54: -2782868973841132595
+      BossShell_55: 4124281536949579852
+      BossShell_56: -293976519315294178
+      BossShell_57: -7780788266721815495
+      BossShell_58: 8601182954087030184
+      BossShell_59: 4378218547740549082
+      BossShell_6: -2973002723726576399
+      BossShell_60: -5887480881175189019
+      BossShell_61: -7776859317581745178
+      BossShell_62: -5619006497120944203
+      BossShell_63: -2745530138639251317
+      BossShell_64: -5817304026726084135
+      BossShell_65: 4274913324803735777
+      BossShell_66: -7909011630834225471
+      BossShell_67: 3828761996479173434
+      BossShell_68: 4706804800927761180
+      BossShell_69: 6272540763237667894
+      BossShell_7: -7995068931695370358
+      BossShell_70: 1015084706539239497
+      BossShell_71: 2062089158587661288
+      BossShell_72: 3312157902676315810
+      BossShell_73: -3059997094796910687
+      BossShell_74: -7125990046923944885
+      BossShell_75: 5729725643430574416
+      BossShell_76: -5244349657971230398
+      BossShell_77: -2527623636036044276
+      BossShell_78: -8357092618612208104
+      BossShell_79: 2073603197652288283
+      BossShell_8: -4451635954439628356
+      BossShell_80: -9004913357444015221
+      BossShell_81: -984051937670942098
+      BossShell_82: -8644323760179822597
+      BossShell_83: -8063527571461163067
+      BossShell_84: 1996943788124672082
+      BossShell_85: 1830337996640479796
+      BossShell_86: 6457438716409656896
+      BossShell_87: -2358647988148548482
+      BossShell_88: -1333473383497906434
+      BossShell_89: 8499697205197985815
+      BossShell_9: -1065810117727049906
+      BossShell_90: -3783529384440288737
+      BossShell_91: 114536357769755265
+      BossShell_92: -2018561054744063142
+      BossShell_93: 4699081186427541797
+      BossShell_94: 2465630838088809512
+      BossShell_95: -3039050545325171512
+      BossShell_96: -4783442504122499471
+      BossShell_97: -3313883508608442457
+      BossShell_98: 6109613334002020342
+      BossShell_99: 4218278019231903253
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

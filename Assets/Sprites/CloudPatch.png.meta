@@ -1,0 +1,1082 @@
+fileFormatVersion: 2
+guid: b2ed0e00d9548884e8a86971fe53447b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1571233419359548678
+    second: CloudPatch_0
+  - first:
+      213: -972378234543459701
+    second: CloudPatch_1
+  - first:
+      213: 6439453069705852229
+    second: CloudPatch_2
+  - first:
+      213: 9038534962855865736
+    second: CloudPatch_3
+  - first:
+      213: -2511154811664973101
+    second: CloudPatch_4
+  - first:
+      213: 628041603580049031
+    second: CloudPatch_5
+  - first:
+      213: 1689035052348329330
+    second: CloudPatch_6
+  - first:
+      213: -2946177184070059253
+    second: CloudPatch_7
+  - first:
+      213: -5241564475031296082
+    second: CloudPatch_8
+  - first:
+      213: -3819230332815720902
+    second: CloudPatch_9
+  - first:
+      213: 8297254339702813379
+    second: CloudPatch_10
+  - first:
+      213: 762749031765893721
+    second: CloudPatch_11
+  - first:
+      213: 1740234041654496772
+    second: CloudPatch_12
+  - first:
+      213: 4754179572304535320
+    second: CloudPatch_13
+  - first:
+      213: 4796768345403798480
+    second: CloudPatch_14
+  - first:
+      213: -6486121210862683598
+    second: CloudPatch_15
+  - first:
+      213: -8452944242710896633
+    second: CloudPatch_16
+  - first:
+      213: 233445481936708707
+    second: CloudPatch_17
+  - first:
+      213: 8638501000063839472
+    second: CloudPatch_18
+  - first:
+      213: 8931881269820673384
+    second: CloudPatch_19
+  - first:
+      213: 2579737797580666407
+    second: CloudPatch_20
+  - first:
+      213: -4606793571391408599
+    second: CloudPatch_21
+  - first:
+      213: 8865535608467780117
+    second: CloudPatch_22
+  - first:
+      213: -9166760832687604009
+    second: CloudPatch_23
+  - first:
+      213: 155196664915249100
+    second: CloudPatch_24
+  - first:
+      213: -3648464173575235956
+    second: CloudPatch_25
+  - first:
+      213: 8494621966592034030
+    second: CloudPatch_26
+  - first:
+      213: 1391910340444541509
+    second: CloudPatch_27
+  - first:
+      213: -5140287198641884023
+    second: CloudPatch_28
+  - first:
+      213: -55194683803927612
+    second: CloudPatch_29
+  - first:
+      213: -8551970523237464887
+    second: CloudPatch_30
+  - first:
+      213: 4059815817996014258
+    second: CloudPatch_31
+  - first:
+      213: -4263018941477640184
+    second: CloudPatch_32
+  - first:
+      213: 2168110806414512209
+    second: CloudPatch_33
+  - first:
+      213: -2115777495903625989
+    second: CloudPatch_34
+  - first:
+      213: 7588122613505059571
+    second: CloudPatch_35
+  - first:
+      213: 3523370845794615321
+    second: CloudPatch_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CloudPatch_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 254
+        height: 1120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 605f52c58742ec510800000000000000
+      internalID: 1571233419359548678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 2042
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8237b6c52b6182f0800000000000000
+      internalID: -972378234543459701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1970
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 545bd9ff2788d5950800000000000000
+      internalID: 6439453069705852229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1959
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88de8f619a35f6d70800000000000000
+      internalID: 9038534962855865736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_4
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1820
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d242b2e006962dd0800000000000000
+      internalID: -2511154811664973101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_5
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1136
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7863e8dc28047b800800000000000000
+      internalID: 628041603580049031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_6
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1954
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27dc7646e68a07710800000000000000
+      internalID: 1689035052348329330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_7
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1957
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0bb42ae5731d17d0800000000000000
+      internalID: -2946177184070059253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_8
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1123
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea7e37681e83247b0800000000000000
+      internalID: -5241564475031296082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_9
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1146
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e3f195f3e5ffac0800000000000000
+      internalID: -3819230332815720902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_10
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1071
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c2fd097cd4c52370800000000000000
+      internalID: 8297254339702813379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_11
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 1585
+        width: 106
+        height: 461
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952ed230434d59a00800000000000000
+      internalID: 762749031765893721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_12
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 1572
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ecbd604ad862810800000000000000
+      internalID: 1740234041654496772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_13
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 1570
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f51add12d3af140800000000000000
+      internalID: 4754179572304535320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_14
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1586
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3b1a1556b819240800000000000000
+      internalID: 4796768345403798480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_15
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 1576
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23a3768af1bacf5a0800000000000000
+      internalID: -6486121210862683598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_16
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 1605
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 700a8033ffb11ba80800000000000000
+      internalID: -8452944242710896633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_17
+      rect:
+        serializedVersion: 2
+        x: 1527
+        y: 1583
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 364e141dd6d5d3300800000000000000
+      internalID: 233445481936708707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_18
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1586
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc69ac04ee12e770800000000000000
+      internalID: 8638501000063839472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_19
+      rect:
+        serializedVersion: 2
+        x: 1543
+        y: 1602
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d40a711ba64fb70800000000000000
+      internalID: 8931881269820673384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_20
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 1600
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 726b17edbd11dc320800000000000000
+      internalID: 2579737797580666407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_21
+      rect:
+        serializedVersion: 2
+        x: 1812
+        y: 1294
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92679a797a16110c0800000000000000
+      internalID: -4606793571391408599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_22
+      rect:
+        serializedVersion: 2
+        x: 1813
+        y: 1321
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5127c4e0aa5b80b70800000000000000
+      internalID: 8865535608467780117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_23
+      rect:
+        serializedVersion: 2
+        x: 1813
+        y: 1255
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7def0ba179f19c080800000000000000
+      internalID: -9166760832687604009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_24
+      rect:
+        serializedVersion: 2
+        x: 1814
+        y: 1335
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc749926b8e572200800000000000000
+      internalID: 155196664915249100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_25
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 1344
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c861f4e1a2d0e5dc0800000000000000
+      internalID: -3648464173575235956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_26
+      rect:
+        serializedVersion: 2
+        x: 1820
+        y: 1271
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee4c2f31ca5f2e570800000000000000
+      internalID: 8494621966592034030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_27
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 565
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 542d369741f015310800000000000000
+      internalID: 1391910340444541509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_28
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 561
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9847679f6080aa8b0800000000000000
+      internalID: -5140287198641884023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_29
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 566
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb706e3ab8eb3ff0800000000000000
+      internalID: -55194683803927612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_30
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 560
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c4c1d09e1c415980800000000000000
+      internalID: -8551970523237464887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_31
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 223
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b21a250afc575830800000000000000
+      internalID: 4059815817996014258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_32
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 229
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808a672fbd6b6d4c0800000000000000
+      internalID: -4263018941477640184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_33
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 192
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 150d5029a4da61e10800000000000000
+      internalID: 2168110806414512209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_34
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 161
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc16ecc39f33a2e0800000000000000
+      internalID: -2115777495903625989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_35
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 144
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fae31a305d6e4960800000000000000
+      internalID: 7588122613505059571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CloudPatch_36
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 95
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9104e8bdd1785e030800000000000000
+      internalID: 3523370845794615321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CloudPatch_0: 1571233419359548678
+      CloudPatch_1: -972378234543459701
+      CloudPatch_10: 8297254339702813379
+      CloudPatch_11: 762749031765893721
+      CloudPatch_12: 1740234041654496772
+      CloudPatch_13: 4754179572304535320
+      CloudPatch_14: 4796768345403798480
+      CloudPatch_15: -6486121210862683598
+      CloudPatch_16: -8452944242710896633
+      CloudPatch_17: 233445481936708707
+      CloudPatch_18: 8638501000063839472
+      CloudPatch_19: 8931881269820673384
+      CloudPatch_2: 6439453069705852229
+      CloudPatch_20: 2579737797580666407
+      CloudPatch_21: -4606793571391408599
+      CloudPatch_22: 8865535608467780117
+      CloudPatch_23: -9166760832687604009
+      CloudPatch_24: 155196664915249100
+      CloudPatch_25: -3648464173575235956
+      CloudPatch_26: 8494621966592034030
+      CloudPatch_27: 1391910340444541509
+      CloudPatch_28: -5140287198641884023
+      CloudPatch_29: -55194683803927612
+      CloudPatch_3: 9038534962855865736
+      CloudPatch_30: -8551970523237464887
+      CloudPatch_31: 4059815817996014258
+      CloudPatch_32: -4263018941477640184
+      CloudPatch_33: 2168110806414512209
+      CloudPatch_34: -2115777495903625989
+      CloudPatch_35: 7588122613505059571
+      CloudPatch_36: 3523370845794615321
+      CloudPatch_4: -2511154811664973101
+      CloudPatch_5: 628041603580049031
+      CloudPatch_6: 1689035052348329330
+      CloudPatch_7: -2946177184070059253
+      CloudPatch_8: -5241564475031296082
+      CloudPatch_9: -3819230332815720902
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
