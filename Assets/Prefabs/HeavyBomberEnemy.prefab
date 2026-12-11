@@ -185,6 +185,12 @@ MonoBehaviour:
   scoreValue: 300
   explosionPrefab: {fileID: 4190724816640850537, guid: 8b007edd9bc0aef4fa24d8d7b1170412, type: 3}
   explosionScale: 1.4
+  enemyBulletPrefab: {fileID: 3331058284868095214, guid: 9498f0e3ea9eb6c47a93db2b4970c779, type: 3}
+  minFireInterval: 0.7
+  maxFireInterval: 1.3
+  bulletOffsetY: 0.7
+  healthPickupPrefab: {fileID: 2196939771049803919, guid: c931cf9f674f7874d80c9ea0ca5cdc42, type: 3}
+  healthDropChance: 35
   isBoss: 0
   bossStopY: 2.6
   bossFireInterval: 1.1

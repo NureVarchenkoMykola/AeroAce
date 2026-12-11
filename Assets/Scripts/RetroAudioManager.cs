@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class RetroAudioManager : MonoBehaviour
 {
@@ -42,7 +43,14 @@ public class RetroAudioManager : MonoBehaviour
         defaultBattleClip = CreateWarmBattleMusic();
         defaultMenuClip = CreateCalmMenuMusic();
 
-        PlayBattleMusic();
+        if (SceneManager.GetActiveScene().name == "MainMenu")
+        {
+            PlayMenuMusic();
+        }
+        else
+        {
+            PlayBattleMusic();
+        }
     }
 
     void Update()
@@ -68,6 +76,23 @@ public class RetroAudioManager : MonoBehaviour
         musicSource.Stop();
         musicSource.clip = battleMusicClip != null ? battleMusicClip : defaultBattleClip;
         musicSource.volume = battleMusicVolume;
+        musicSource.loop = true;
+        musicSource.Play();
+    }
+
+    public void PlayMenuMusic()
+    {
+        menuMusicDelay = -1f;
+
+        if (musicSource == null) return;
+
+        musicSource.Stop();
+
+        musicSource.clip = menuMusicClip != null
+            ? menuMusicClip
+            : defaultMenuClip;
+
+        musicSource.volume = menuMusicVolume;
         musicSource.loop = true;
         musicSource.Play();
     }

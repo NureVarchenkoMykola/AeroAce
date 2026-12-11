@@ -4,11 +4,19 @@ public class EnemyBullet : MonoBehaviour
 {
     public float speed = 5.5f;
     public Vector2 direction = Vector2.down;
+    public int damage = 1;
+
+    private bool hasHit = false;
 
     void Update()
     {
-        transform.Translate(direction.normalized * speed * Time.deltaTime, Space.World);
-        if (transform.position.y < -6f || Mathf.Abs(transform.position.x) > 3.5f)
+        transform.Translate(
+            direction.normalized * speed * Time.deltaTime,
+            Space.World
+        );
+
+        if (transform.position.y < -6f ||
+            Mathf.Abs(transform.position.x) > 3.5f)
         {
             Destroy(gameObject);
         }
@@ -16,11 +24,17 @@ public class EnemyBullet : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.GetComponent<PlayerController>() != null)
+        if (hasHit) return;
+
+        PlayerController player =
+            other.GetComponent<PlayerController>();
+
+        if (player != null)
         {
-            if (RetroAudioManager.instance != null) RetroAudioManager.instance.PlayExplosion(true);
-            Destroy(other.gameObject);
-            if (GameManager.instance != null) GameManager.instance.GameOver();
+            hasHit = true;
+
+            player.TakeDamage(damage);
+
             Destroy(gameObject);
         }
     }

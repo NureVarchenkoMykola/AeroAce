@@ -9,6 +9,19 @@ public class Enemy : MonoBehaviour
     public GameObject explosionPrefab;
     public float explosionScale = 1f;
 
+    [Header("Enemy Shooting")]
+    public GameObject enemyBulletPrefab;
+    public float minFireInterval = 0.8f;
+    public float maxFireInterval = 1.8f;
+    public float bulletOffsetY = 0.6f;
+    private float enemyFireTimer;
+
+    [Header("Loot Settings")]
+    public GameObject healthPickupPrefab;
+    [Range(0f, 100f)]
+    public float healthDropChance = 0f;
+    private bool lootChecked = false;
+
     [Header("Boss Settings")]
     public bool isBoss = false;
     public float bossStopY = 2.6f;
@@ -24,11 +37,50 @@ public class Enemy : MonoBehaviour
     private SpriteRenderer hpFillRenderer;
     private float bossDir = 1f;
     private float bossFireTimer = 0f;
+    private bool isDestroyed = false;
 
     void Start()
     {
+        ApplyDifficulty();
+
         currentHealth = maxHealth;
         CreateHealthBar();
+
+        enemyFireTimer = Random.Range(
+            minFireInterval, maxFireInterval);
+    }
+
+    void ApplyDifficulty()
+    {
+        EnemySpawner spawner = EnemySpawner.instance;
+
+        if (spawner == null) return;
+
+        if (isBoss)
+        {
+            maxHealth = Mathf.Max(
+                1,
+                Mathf.RoundToInt(
+                    maxHealth * spawner.BossHealthMultiplier
+                )
+            );
+
+            bossFireInterval *= spawner.FireIntervalMultiplier;
+        }
+        else
+        {
+            speed *= spawner.SpeedMultiplier;
+
+            maxHealth = Mathf.Max(
+                1,
+                Mathf.RoundToInt(
+                    maxHealth * spawner.HealthMultiplier
+                )
+            );
+
+            minFireInterval *= spawner.FireIntervalMultiplier;
+            maxFireInterval *= spawner.FireIntervalMultiplier;
+        }
     }
 
     void CreateHealthBar()
@@ -70,21 +122,30 @@ public class Enemy : MonoBehaviour
         hpFillRenderer.color = Color.Lerp(new Color(0.95f, 0.2f, 0.15f), new Color(0.2f, 0.95f, 0.3f), ratio);
     }
 
+    
     void Update()
     {
         if (isBoss)
         {
             if (transform.position.y > bossStopY)
             {
-                transform.Translate(Vector3.down * speed * Time.deltaTime);
+                transform.Translate(
+                    Vector3.down * speed * Time.deltaTime);
             }
             else
             {
-                transform.Translate(Vector3.right * bossDir * (speed * 0.9f) * Time.deltaTime);
-                if (transform.position.x > 0.95f) bossDir = -1f;
-                if (transform.position.x < -0.95f) bossDir = 1f;
+                transform.Translate(
+                    Vector3.right * bossDir *
+                    (speed * 0.9f) * Time.deltaTime);
+
+                if (transform.position.x > 0.95f)
+                    bossDir = -1f;
+
+                if (transform.position.x < -0.95f)
+                    bossDir = 1f;
 
                 bossFireTimer += Time.deltaTime;
+
                 if (bossFireTimer >= bossFireInterval)
                 {
                     bossFireTimer = 0f;
@@ -94,11 +155,50 @@ public class Enemy : MonoBehaviour
         }
         else
         {
-            transform.Translate(Vector3.down * speed * Time.deltaTime);
+            transform.Translate(
+                Vector3.down * speed * Time.deltaTime);
+
             if (transform.position.y < -6f)
             {
                 Destroy(gameObject);
+                return;
             }
+
+            if (transform.position.y < 4.3f &&
+                transform.position.y > -3.5f)
+            {
+                enemyFireTimer -= Time.deltaTime;
+
+                if (enemyFireTimer <= 0f)
+                {
+                    FireEnemyBullet();
+
+                    enemyFireTimer = Random.Range(
+                        minFireInterval, maxFireInterval);
+                }
+            }
+        }
+    }
+
+
+    void FireEnemyBullet()
+    {
+        if (enemyBulletPrefab == null) return;
+
+        Vector3 spawnPos = transform.position +
+            new Vector3(0f, -bulletOffsetY, 0f);
+
+        GameObject shot = Instantiate(
+            enemyBulletPrefab,
+            spawnPos,
+            Quaternion.identity
+        );
+
+        EnemyBullet bullet = shot.GetComponent<EnemyBullet>();
+
+        if (bullet != null)
+        {
+            bullet.direction = Vector2.down;
         }
     }
 
@@ -119,38 +219,92 @@ public class Enemy : MonoBehaviour
         }
     }
 
+    void DropLoot()
+    {
+        if (lootChecked) return;
+
+        lootChecked = true;
+
+        if (healthPickupPrefab == null ||
+            healthDropChance <= 0f)
+        {
+            return;
+        }
+
+        if (Random.value * 100f < healthDropChance ||
+            healthDropChance >= 100f)
+        {
+            Instantiate(
+                healthPickupPrefab,
+                transform.position,
+                Quaternion.identity
+            );
+        }
+    }
+
     void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.GetComponent<Bullet>() != null)
+        if (isDestroyed) return;
+
+        Bullet bullet = other.GetComponent<Bullet>();
+
+        if (bullet != null)
         {
-            Destroy(other.gameObject);
+            if (!bullet.TryRegisterHit()) return;
+
             currentHealth--;
+
             UpdateHealthBar();
 
             if (currentHealth <= 0)
             {
+                isDestroyed = true;
+
                 if (explosionPrefab != null)
                 {
-                    GameObject exp = Instantiate(explosionPrefab, transform.position, Quaternion.identity);
+                    GameObject exp = Instantiate(
+                        explosionPrefab,
+                        transform.position,
+                        Quaternion.identity
+                    );
+
                     exp.transform.localScale *= explosionScale;
                 }
-                if (RetroAudioManager.instance != null) RetroAudioManager.instance.PlayExplosion(isBoss);
-                if (GameManager.instance != null) GameManager.instance.AddScore(scoreValue);
-                if (isBoss && EnemySpawner.instance != null) EnemySpawner.instance.OnBossDefeated();
+
+                if (RetroAudioManager.instance != null)
+                {
+                    RetroAudioManager.instance.PlayExplosion(isBoss);
+                }
+
+                if (GameManager.instance != null)
+                {
+                    GameManager.instance.AddScore(scoreValue);
+
+                    GameManager.instance.RegisterEnemyDestroyed(
+                        isBoss
+                    );
+                }
+
+                if (isBoss && EnemySpawner.instance != null)
+                {
+                    EnemySpawner.instance.OnBossDefeated();
+                }
+
+                DropLoot();
 
                 Destroy(gameObject);
             }
             else
             {
-                if (RetroAudioManager.instance != null) RetroAudioManager.instance.PlayHit();
+                if (RetroAudioManager.instance != null)
+                {
+                    RetroAudioManager.instance.PlayHit();
+                }
             }
         }
         else if (other.GetComponent<PlayerController>() != null)
         {
-            if (explosionPrefab != null) Instantiate(explosionPrefab, other.transform.position, Quaternion.identity);
-            if (RetroAudioManager.instance != null) RetroAudioManager.instance.PlayExplosion(true);
-            Destroy(other.gameObject);
-            if (GameManager.instance != null) GameManager.instance.GameOver();
+            other.GetComponent<PlayerController>().Die();
         }
     }
 }

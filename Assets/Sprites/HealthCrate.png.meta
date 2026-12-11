@@ -1,0 +1,3266 @@
+fileFormatVersion: 2
+guid: e47870fc37ecccf40a387368e3023e1a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6658091833944989328
+    second: HealthCrate_0
+  - first:
+      213: 3700729471522196484
+    second: HealthCrate_1
+  - first:
+      213: 3597337936456564657
+    second: HealthCrate_2
+  - first:
+      213: -780388527563952829
+    second: HealthCrate_3
+  - first:
+      213: -2348899431708187897
+    second: HealthCrate_4
+  - first:
+      213: 4414602426319625632
+    second: HealthCrate_5
+  - first:
+      213: 2419462022363539653
+    second: HealthCrate_6
+  - first:
+      213: 6777149843963077079
+    second: HealthCrate_7
+  - first:
+      213: 1022480677459758520
+    second: HealthCrate_8
+  - first:
+      213: -1851154806758711031
+    second: HealthCrate_9
+  - first:
+      213: 573263399408624921
+    second: HealthCrate_10
+  - first:
+      213: 4847278810306723448
+    second: HealthCrate_11
+  - first:
+      213: -4837339311502592092
+    second: HealthCrate_12
+  - first:
+      213: 2661479237630425805
+    second: HealthCrate_13
+  - first:
+      213: -7765630383415541455
+    second: HealthCrate_14
+  - first:
+      213: -3467320424604659591
+    second: HealthCrate_15
+  - first:
+      213: 5369378344385767707
+    second: HealthCrate_16
+  - first:
+      213: -1100540423562519474
+    second: HealthCrate_17
+  - first:
+      213: -8019098279816930685
+    second: HealthCrate_18
+  - first:
+      213: 3873392096246886387
+    second: HealthCrate_19
+  - first:
+      213: -1176038515657362480
+    second: HealthCrate_20
+  - first:
+      213: -7881452041104564378
+    second: HealthCrate_21
+  - first:
+      213: 5353736735639475629
+    second: HealthCrate_22
+  - first:
+      213: 5974523281767033671
+    second: HealthCrate_23
+  - first:
+      213: -7094097936724005168
+    second: HealthCrate_24
+  - first:
+      213: -2101062326216803759
+    second: HealthCrate_25
+  - first:
+      213: 8900960700375920465
+    second: HealthCrate_26
+  - first:
+      213: -2992759981749263271
+    second: HealthCrate_27
+  - first:
+      213: 1955240238980747619
+    second: HealthCrate_28
+  - first:
+      213: -4831872664576240423
+    second: HealthCrate_29
+  - first:
+      213: 3441500852658537324
+    second: HealthCrate_30
+  - first:
+      213: 6571116190608619188
+    second: HealthCrate_31
+  - first:
+      213: -4057227704676499379
+    second: HealthCrate_32
+  - first:
+      213: 4306311359146418863
+    second: HealthCrate_33
+  - first:
+      213: -8164720180848353146
+    second: HealthCrate_34
+  - first:
+      213: 6776727160606723954
+    second: HealthCrate_35
+  - first:
+      213: -3716288360983969992
+    second: HealthCrate_36
+  - first:
+      213: -4370750355313281889
+    second: HealthCrate_37
+  - first:
+      213: -5240520777274449357
+    second: HealthCrate_38
+  - first:
+      213: 5838297415014422484
+    second: HealthCrate_39
+  - first:
+      213: -4993898490794264200
+    second: HealthCrate_40
+  - first:
+      213: 4571648363654298481
+    second: HealthCrate_41
+  - first:
+      213: 3313361739716652639
+    second: HealthCrate_42
+  - first:
+      213: -7940042930830648310
+    second: HealthCrate_43
+  - first:
+      213: -8563003131921893468
+    second: HealthCrate_44
+  - first:
+      213: 5706724610670178365
+    second: HealthCrate_45
+  - first:
+      213: -6398598658918025103
+    second: HealthCrate_46
+  - first:
+      213: 3577982953255264891
+    second: HealthCrate_47
+  - first:
+      213: -7194980027415154046
+    second: HealthCrate_48
+  - first:
+      213: 3380851179083431179
+    second: HealthCrate_49
+  - first:
+      213: -6104854379958282800
+    second: HealthCrate_50
+  - first:
+      213: 4593225753811014305
+    second: HealthCrate_51
+  - first:
+      213: 3905695010705080225
+    second: HealthCrate_52
+  - first:
+      213: -4161900395164856520
+    second: HealthCrate_53
+  - first:
+      213: 3094961491025436984
+    second: HealthCrate_54
+  - first:
+      213: -6991278203161811285
+    second: HealthCrate_55
+  - first:
+      213: -6715898169880554472
+    second: HealthCrate_56
+  - first:
+      213: -3701794787085815575
+    second: HealthCrate_57
+  - first:
+      213: 896572065838178823
+    second: HealthCrate_58
+  - first:
+      213: 4635238856849756945
+    second: HealthCrate_59
+  - first:
+      213: -2254121347596405111
+    second: HealthCrate_60
+  - first:
+      213: -4210155755992395885
+    second: HealthCrate_61
+  - first:
+      213: -4459795234516990229
+    second: HealthCrate_62
+  - first:
+      213: -1310475159643384869
+    second: HealthCrate_63
+  - first:
+      213: 8677674462645186970
+    second: HealthCrate_64
+  - first:
+      213: 622504825881928310
+    second: HealthCrate_65
+  - first:
+      213: -780674915043901678
+    second: HealthCrate_66
+  - first:
+      213: 5079091880689076197
+    second: HealthCrate_67
+  - first:
+      213: -8138062000797711081
+    second: HealthCrate_68
+  - first:
+      213: 4163379535253301813
+    second: HealthCrate_69
+  - first:
+      213: 6664497697702073305
+    second: HealthCrate_70
+  - first:
+      213: -5617246441219902194
+    second: HealthCrate_71
+  - first:
+      213: 454878089371061251
+    second: HealthCrate_72
+  - first:
+      213: -7954059642877627272
+    second: HealthCrate_73
+  - first:
+      213: 527767159590759559
+    second: HealthCrate_74
+  - first:
+      213: -780484515715273513
+    second: HealthCrate_75
+  - first:
+      213: -6308694564459068866
+    second: HealthCrate_76
+  - first:
+      213: -4823812581491361649
+    second: HealthCrate_77
+  - first:
+      213: 4774681485668730095
+    second: HealthCrate_78
+  - first:
+      213: 9158363566220520555
+    second: HealthCrate_79
+  - first:
+      213: 1436798081146872624
+    second: HealthCrate_80
+  - first:
+      213: -4800030854316136502
+    second: HealthCrate_81
+  - first:
+      213: -5588452204100817262
+    second: HealthCrate_82
+  - first:
+      213: 3273726973480095087
+    second: HealthCrate_83
+  - first:
+      213: -6789294677902572236
+    second: HealthCrate_84
+  - first:
+      213: -4231206588845663417
+    second: HealthCrate_85
+  - first:
+      213: 6684750962440950809
+    second: HealthCrate_86
+  - first:
+      213: 3311167931080768366
+    second: HealthCrate_87
+  - first:
+      213: -8996850711103210831
+    second: HealthCrate_88
+  - first:
+      213: -2807158080683764078
+    second: HealthCrate_89
+  - first:
+      213: -7454360240085419016
+    second: HealthCrate_90
+  - first:
+      213: 6831018315315480425
+    second: HealthCrate_91
+  - first:
+      213: -8868067027071862590
+    second: HealthCrate_92
+  - first:
+      213: 2846349073692588458
+    second: HealthCrate_93
+  - first:
+      213: 2528413895466343469
+    second: HealthCrate_94
+  - first:
+      213: -5950763714081925740
+    second: HealthCrate_95
+  - first:
+      213: 2324697582226525553
+    second: HealthCrate_96
+  - first:
+      213: 4299851756163359276
+    second: HealthCrate_97
+  - first:
+      213: -548164365760830169
+    second: HealthCrate_98
+  - first:
+      213: 9003205119710775332
+    second: HealthCrate_99
+  - first:
+      213: 5147685134978978608
+    second: HealthCrate_100
+  - first:
+      213: 8462144482458223091
+    second: HealthCrate_101
+  - first:
+      213: 5880307965704205194
+    second: HealthCrate_102
+  - first:
+      213: -3229433896555748983
+    second: HealthCrate_103
+  - first:
+      213: 1874726922589138180
+    second: HealthCrate_104
+  - first:
+      213: -2256168772211977361
+    second: HealthCrate_105
+  - first:
+      213: 8783145284192666159
+    second: HealthCrate_106
+  - first:
+      213: 7161682453246881494
+    second: HealthCrate_107
+  - first:
+      213: 2921298506059728472
+    second: HealthCrate_108
+  - first:
+      213: 7845335096928310121
+    second: HealthCrate_109
+  - first:
+      213: 2422972666644859863
+    second: HealthCrate_110
+  - first:
+      213: -5453550008165711149
+    second: HealthCrate_111
+  - first:
+      213: -9010360148206148898
+    second: HealthCrate_112
+  - first:
+      213: 7710118501935226891
+    second: HealthCrate_113
+  - first:
+      213: -6654461534090804847
+    second: HealthCrate_114
+  - first:
+      213: -8351054484529765872
+    second: HealthCrate_115
+  - first:
+      213: 1873104481431087283
+    second: HealthCrate_116
+  - first:
+      213: 1669509708979408755
+    second: HealthCrate_117
+  - first:
+      213: 4480188726444006789
+    second: HealthCrate_118
+  - first:
+      213: -4006683241854441019
+    second: HealthCrate_119
+  - first:
+      213: 3966497343002345965
+    second: HealthCrate_120
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HealthCrate_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1696
+        width: 95
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e58343f3b466c50800000000000000
+      internalID: 6658091833944989328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_1
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 2020
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40c46e7d8d1ab5330800000000000000
+      internalID: 3700729471522196484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_2
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 1985
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bfb78f2bcf4ce130800000000000000
+      internalID: 3597337936456564657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_3
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 2001
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34da2c3d4c08b25f0800000000000000
+      internalID: -780388527563952829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_4
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 1504
+        width: 235
+        height: 544
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 703aaef6968076fd0800000000000000
+      internalID: -2348899431708187897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_5
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 2016
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0addb556481d34d30800000000000000
+      internalID: 4414602426319625632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_6
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 2016
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8e686f3e7a39120800000000000000
+      internalID: 2419462022363539653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_7
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 1918
+        width: 77
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d1630f40e54d0e50800000000000000
+      internalID: 6777149843963077079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_8
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 2040
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bd80b142c4903e00800000000000000
+      internalID: 1022480677459758520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_9
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 2030
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 901e3e6d2806f46e0800000000000000
+      internalID: -1851154806758711031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_10
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 1950
+        width: 185
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 915eb744604a4f700800000000000000
+      internalID: 573263399408624921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_11
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 2020
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e3c9f556ef44340800000000000000
+      internalID: 4847278810306723448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_12
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 1990
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a7fad786815edcb0800000000000000
+      internalID: -4837339311502592092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_13
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 1907
+        width: 285
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcaf908f3497fe420800000000000000
+      internalID: 2661479237630425805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_14
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 1894
+        width: 152
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13149837f40fa3490800000000000000
+      internalID: -7765630383415541455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_15
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 1894
+        width: 65
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9709bf8c17a91efc0800000000000000
+      internalID: -3467320424604659591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_16
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1892
+        width: 74
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b19e9c1f72dd38a40800000000000000
+      internalID: 5369378344385767707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_17
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 1964
+        width: 39
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c1990d0581ab0f0800000000000000
+      internalID: -1100540423562519474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_18
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 2009
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ad09cf99076b090800000000000000
+      internalID: -8019098279816930685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_19
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 2005
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ffe994e69d01c530800000000000000
+      internalID: 3873392096246886387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_20
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 1965
+        width: 34
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3b010733fddafe0800000000000000
+      internalID: -1176038515657362480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_21
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 2031
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f5fa750257f9290800000000000000
+      internalID: -7881452041104564378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_22
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 2028
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da510cc123b4c4a40800000000000000
+      internalID: 5353736735639475629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_23
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 1897
+        width: 53
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74b66083545c9e250800000000000000
+      internalID: 5974523281767033671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_24
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 2016
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0deebbf3383bc8d90800000000000000
+      internalID: -7094097936724005168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_25
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 2009
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a34ea32f687d2e0800000000000000
+      internalID: -2101062326216803759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_26
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 2020
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f6e910990968b70800000000000000
+      internalID: 8900960700375920465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_27
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 1987
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954a4d527a49776d0800000000000000
+      internalID: -2992759981749263271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_28
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1986
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3615ff653a8622b10800000000000000
+      internalID: 1955240238980747619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_29
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 2042
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d45304796db1fcb0800000000000000
+      internalID: -4831872664576240423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_30
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 2021
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c638ae8aacaa2cf20800000000000000
+      internalID: 3441500852658537324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_31
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 2018
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b67b0f2c5b413b50800000000000000
+      internalID: 6571116190608619188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_32
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 1901
+        width: 61
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4042e116e4d1b7c0800000000000000
+      internalID: -4057227704676499379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_33
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 2032
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa2e6268d5713cb30800000000000000
+      internalID: 4306311359146418863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_34
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 2020
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 680221a014611be80800000000000000
+      internalID: -8164720180848353146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_35
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1985
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27f84bba275cb0e50800000000000000
+      internalID: 6776727160606723954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_36
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 1980
+        width: 30
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83fb1a8ec671d6cc0800000000000000
+      internalID: -3716288360983969992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_37
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 2041
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94b3a585b9f753c0800000000000000
+      internalID: -4370750355313281889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_38
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 2035
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 332a0885e1ee547b0800000000000000
+      internalID: -5240520777274449357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_39
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 2012
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d7140bf09cc50150800000000000000
+      internalID: 5838297415014422484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_40
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 1984
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87939db08cb12bab0800000000000000
+      internalID: -4993898490794264200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_41
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 1926
+        width: 41
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17b3c9117f1c17f30800000000000000
+      internalID: 4571648363654298481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_42
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 2024
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5e6e2482fc6bfd20800000000000000
+      internalID: 3313361739716652639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_43
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 2040
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0cdc76c50d4fc190800000000000000
+      internalID: -7940042930830648310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_44
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 2021
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a7fc3f250a1a2980800000000000000
+      internalID: -8563003131921893468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_45
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 1982
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d30b9f14ccb523f40800000000000000
+      internalID: 5706724610670178365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_46
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 1920
+        width: 150
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17876e2cb6c9337a0800000000000000
+      internalID: -6398598658918025103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_47
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 1989
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b72ee2df98c87a130800000000000000
+      internalID: 3577982953255264891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_48
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 1890
+        width: 229
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 282b3e329cb462c90800000000000000
+      internalID: -7194980027415154046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_49
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 1986
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0d7abf1c323bee20800000000000000
+      internalID: 3380851179083431179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_50
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 2016
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d5591d4943374ba0800000000000000
+      internalID: -6104854379958282800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_51
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 2028
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a2d415bc7a6ebf30800000000000000
+      internalID: 4593225753811014305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_52
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 1927
+        width: 104
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1af77124be0d33630800000000000000
+      internalID: 3905695010705080225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_53
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 2011
+        width: 29
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f04ab24a5fd36c0800000000000000
+      internalID: -4161900395164856520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_54
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 1974
+        width: 37
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 831a51a041383fa20800000000000000
+      internalID: 3094961491025436984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_55
+      rect:
+        serializedVersion: 2
+        x: 1714
+        y: 2027
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6eb9ef38df9fe90800000000000000
+      internalID: -6991278203161811285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_56
+      rect:
+        serializedVersion: 2
+        x: 1725
+        y: 1981
+        width: 49
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 814d29462365cc2a0800000000000000
+      internalID: -6715898169880554472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_57
+      rect:
+        serializedVersion: 2
+        x: 1730
+        y: 2036
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e07b5c014590acc0800000000000000
+      internalID: -3701794787085815575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_58
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 2023
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702a2db2b83417c00800000000000000
+      internalID: 896572065838178823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_59
+      rect:
+        serializedVersion: 2
+        x: 1774
+        y: 689
+        width: 274
+        height: 1359
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1131e978e2da35040800000000000000
+      internalID: 4635238856849756945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_60
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 0
+        width: 2045
+        height: 1893
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98634e3c390c7b0e0800000000000000
+      internalID: -2254121347596405111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_61
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 1881
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39fc10375a58295c0800000000000000
+      internalID: -4210155755992395885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_62
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1764
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be682abfcdf9b12c0800000000000000
+      internalID: -4459795234516990229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_63
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1765
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd39b7619c140dde0800000000000000
+      internalID: -1310475159643384869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_64
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1745
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a91f17e82fa4d6870800000000000000
+      internalID: 8677674462645186970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_65
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1750
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 672a8a947d493a800800000000000000
+      internalID: 622504825881928310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_66
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1733
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21fffbb0d4c7a25f0800000000000000
+      internalID: -780674915043901678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_67
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1719
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e70b02c72f8c7640800000000000000
+      internalID: 5079091880689076197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_68
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1733
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71509524abbcf0f80800000000000000
+      internalID: -8138062000797711081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_69
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1740
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a67e7f0ab47c930800000000000000
+      internalID: 4163379535253301813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_70
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1727
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d3d0f5985d0d7c50800000000000000
+      internalID: 6664497697702073305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_71
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 1729
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05b2478f188b02b0800000000000000
+      internalID: -5617246441219902194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_72
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1728
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30c0215563d005600800000000000000
+      internalID: 454878089371061251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_73
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1726
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8743200b5e08d9190800000000000000
+      internalID: -7954059642877627272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_74
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1730
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c26877f61035700800000000000000
+      internalID: 527767159590759559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_75
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 1724
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc2918d7792b25f0800000000000000
+      internalID: -780484515715273513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_76
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1697
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e32caf0f7b30378a0800000000000000
+      internalID: -6308694564459068866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_77
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1710
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f88b529c3006e0db0800000000000000
+      internalID: -4823812581491361649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_78
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1701
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe44bec8383134240800000000000000
+      internalID: 4774681485668730095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_79
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1708
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c2470f32b091f70800000000000000
+      internalID: 9158363566220520555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_80
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1712
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 033e8b80e3880f310800000000000000
+      internalID: 1436798081146872624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_81
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1705
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac76291ae5dd26db0800000000000000
+      internalID: -4800030854316136502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_82
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1700
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e625a4454d172b0800000000000000
+      internalID: -5588452204100817262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_83
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1640
+        width: 37
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6d45e1665d9e6d20800000000000000
+      internalID: 3273726973480095087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_84
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1701
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 435ca20367497c1a0800000000000000
+      internalID: -6789294677902572236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_85
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 1697
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74bdf8c760cb745c0800000000000000
+      internalID: -4231206588845663417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_86
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1678
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9145e30459105cc50800000000000000
+      internalID: 6684750962440950809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_87
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1685
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6bfbb3a0b1a3fd20800000000000000
+      internalID: 3311167931080768366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_88
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1699
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1baf87312f3c42380800000000000000
+      internalID: -8996850711103210831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_89
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1688
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2961a7c3998fa09d0800000000000000
+      internalID: -2807158080683764078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_90
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1663
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fbb9e54bdacc8890800000000000000
+      internalID: -7454360240085419016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_91
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 1681
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 967019a27f6acce50800000000000000
+      internalID: 6831018315315480425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_92
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 1665
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8f60f160c4ee480800000000000000
+      internalID: -8868067027071862590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_93
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1678
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa97534e663408720800000000000000
+      internalID: 2846349073692588458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_94
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 1660
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2cde64ba0bb61320800000000000000
+      internalID: 2528413895466343469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_95
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 1665
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 495dcd73ee3aa6da0800000000000000
+      internalID: -5950763714081925740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_96
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 1668
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d42de522cf24020800000000000000
+      internalID: 2324697582226525553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_97
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1656
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c22e4f004642cab30800000000000000
+      internalID: 4299851756163359276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_98
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 1637
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7256c44e9678468f0800000000000000
+      internalID: -548164365760830169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_99
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 1652
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 428c658fa5fc1fc70800000000000000
+      internalID: 9003205119710775332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_100
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 1644
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0331bfd4b50407740800000000000000
+      internalID: 5147685134978978608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_101
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1642
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f144fa82939f6570800000000000000
+      internalID: 8462144482458223091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_102
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1645
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83f2b980fc0b9150800000000000000
+      internalID: 5880307965704205194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_103
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1623
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 981603a3bfebe23d0800000000000000
+      internalID: -3229433896555748983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_104
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1621
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40d69cf043e540a10800000000000000
+      internalID: 1874726922589138180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_105
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1538
+        width: 54
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f63d9f2947a70b0e0800000000000000
+      internalID: -2256168772211977361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_106
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1622
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2283f2d91004e970800000000000000
+      internalID: 8783145284192666159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_107
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1636
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6deadeb3f38636360800000000000000
+      internalID: 7161682453246881494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_108
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1629
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 856c19873898a8820800000000000000
+      internalID: 2921298506059728472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_109
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 1617
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 963115c44ba30ec60800000000000000
+      internalID: 7845335096928310121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_110
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 179
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7db09d78dc020a120800000000000000
+      internalID: 2422972666644859863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_111
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 165
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d2447669291154b0800000000000000
+      internalID: -5453550008165711149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_112
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 150
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed226d32f25c4f280800000000000000
+      internalID: -9010360148206148898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_113
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 152
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0024047de7dffa60800000000000000
+      internalID: 7710118501935226891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_114
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 146
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1914409dd7a96a3a0800000000000000
+      internalID: -6654461534090804847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_115
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 136
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 012abad21381b1c80800000000000000
+      internalID: -8351054484529765872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_116
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 140
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b864ea0a9a9ef910800000000000000
+      internalID: 1873104481431087283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_117
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 133
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37f88c02c3a4b2710800000000000000
+      internalID: 1669509708979408755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_118
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 140
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d976ed8e3dc2e30800000000000000
+      internalID: 4480188726444006789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_119
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 138
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c961c1e1d66568c0800000000000000
+      internalID: -4006683241854441019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthCrate_120
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 121
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de18f2c6154db0730800000000000000
+      internalID: 3966497343002345965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HealthCrate_0: 6658091833944989328
+      HealthCrate_1: 3700729471522196484
+      HealthCrate_10: 573263399408624921
+      HealthCrate_100: 5147685134978978608
+      HealthCrate_101: 8462144482458223091
+      HealthCrate_102: 5880307965704205194
+      HealthCrate_103: -3229433896555748983
+      HealthCrate_104: 1874726922589138180
+      HealthCrate_105: -2256168772211977361
+      HealthCrate_106: 8783145284192666159
+      HealthCrate_107: 7161682453246881494
+      HealthCrate_108: 2921298506059728472
+      HealthCrate_109: 7845335096928310121
+      HealthCrate_11: 4847278810306723448
+      HealthCrate_110: 2422972666644859863
+      HealthCrate_111: -5453550008165711149
+      HealthCrate_112: -9010360148206148898
+      HealthCrate_113: 7710118501935226891
+      HealthCrate_114: -6654461534090804847
+      HealthCrate_115: -8351054484529765872
+      HealthCrate_116: 1873104481431087283
+      HealthCrate_117: 1669509708979408755
+      HealthCrate_118: 4480188726444006789
+      HealthCrate_119: -4006683241854441019
+      HealthCrate_12: -4837339311502592092
+      HealthCrate_120: 3966497343002345965
+      HealthCrate_13: 2661479237630425805
+      HealthCrate_14: -7765630383415541455
+      HealthCrate_15: -3467320424604659591
+      HealthCrate_16: 5369378344385767707
+      HealthCrate_17: -1100540423562519474
+      HealthCrate_18: -8019098279816930685
+      HealthCrate_19: 3873392096246886387
+      HealthCrate_2: 3597337936456564657
+      HealthCrate_20: -1176038515657362480
+      HealthCrate_21: -7881452041104564378
+      HealthCrate_22: 5353736735639475629
+      HealthCrate_23: 5974523281767033671
+      HealthCrate_24: -7094097936724005168
+      HealthCrate_25: -2101062326216803759
+      HealthCrate_26: 8900960700375920465
+      HealthCrate_27: -2992759981749263271
+      HealthCrate_28: 1955240238980747619
+      HealthCrate_29: -4831872664576240423
+      HealthCrate_3: -780388527563952829
+      HealthCrate_30: 3441500852658537324
+      HealthCrate_31: 6571116190608619188
+      HealthCrate_32: -4057227704676499379
+      HealthCrate_33: 4306311359146418863
+      HealthCrate_34: -8164720180848353146
+      HealthCrate_35: 6776727160606723954
+      HealthCrate_36: -3716288360983969992
+      HealthCrate_37: -4370750355313281889
+      HealthCrate_38: -5240520777274449357
+      HealthCrate_39: 5838297415014422484
+      HealthCrate_4: -2348899431708187897
+      HealthCrate_40: -4993898490794264200
+      HealthCrate_41: 4571648363654298481
+      HealthCrate_42: 3313361739716652639
+      HealthCrate_43: -7940042930830648310
+      HealthCrate_44: -8563003131921893468
+      HealthCrate_45: 5706724610670178365
+      HealthCrate_46: -6398598658918025103
+      HealthCrate_47: 3577982953255264891
+      HealthCrate_48: -7194980027415154046
+      HealthCrate_49: 3380851179083431179
+      HealthCrate_5: 4414602426319625632
+      HealthCrate_50: -6104854379958282800
+      HealthCrate_51: 4593225753811014305
+      HealthCrate_52: 3905695010705080225
+      HealthCrate_53: -4161900395164856520
+      HealthCrate_54: 3094961491025436984
+      HealthCrate_55: -6991278203161811285
+      HealthCrate_56: -6715898169880554472
+      HealthCrate_57: -3701794787085815575
+      HealthCrate_58: 896572065838178823
+      HealthCrate_59: 4635238856849756945
+      HealthCrate_6: 2419462022363539653
+      HealthCrate_60: -2254121347596405111
+      HealthCrate_61: -4210155755992395885
+      HealthCrate_62: -4459795234516990229
+      HealthCrate_63: -1310475159643384869
+      HealthCrate_64: 8677674462645186970
+      HealthCrate_65: 622504825881928310
+      HealthCrate_66: -780674915043901678
+      HealthCrate_67: 5079091880689076197
+      HealthCrate_68: -8138062000797711081
+      HealthCrate_69: 4163379535253301813
+      HealthCrate_7: 6777149843963077079
+      HealthCrate_70: 6664497697702073305
+      HealthCrate_71: -5617246441219902194
+      HealthCrate_72: 454878089371061251
+      HealthCrate_73: -7954059642877627272
+      HealthCrate_74: 527767159590759559
+      HealthCrate_75: -780484515715273513
+      HealthCrate_76: -6308694564459068866
+      HealthCrate_77: -4823812581491361649
+      HealthCrate_78: 4774681485668730095
+      HealthCrate_79: 9158363566220520555
+      HealthCrate_8: 1022480677459758520
+      HealthCrate_80: 1436798081146872624
+      HealthCrate_81: -4800030854316136502
+      HealthCrate_82: -5588452204100817262
+      HealthCrate_83: 3273726973480095087
+      HealthCrate_84: -6789294677902572236
+      HealthCrate_85: -4231206588845663417
+      HealthCrate_86: 6684750962440950809
+      HealthCrate_87: 3311167931080768366
+      HealthCrate_88: -8996850711103210831
+      HealthCrate_89: -2807158080683764078
+      HealthCrate_9: -1851154806758711031
+      HealthCrate_90: -7454360240085419016
+      HealthCrate_91: 6831018315315480425
+      HealthCrate_92: -8868067027071862590
+      HealthCrate_93: 2846349073692588458
+      HealthCrate_94: 2528413895466343469
+      HealthCrate_95: -5950763714081925740
+      HealthCrate_96: 2324697582226525553
+      HealthCrate_97: 4299851756163359276
+      HealthCrate_98: -548164365760830169
+      HealthCrate_99: 9003205119710775332
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
